@@ -1,0 +1,81 @@
+---
+title: AWS 两颗芯片分工，Ergo 一秒最多吐出 2,200 个 token
+date: '2026-12-02'
+weekday: 星期三
+slug: aws-trainium3sr-decode
+category: big-tech-models
+description: AWS 用 Trainium3 读取输入，用新款 SRAM 芯片加速输出，Ergo 在限量预览配置中达到每秒 2,200 个输出 token。
+cover: https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/2026/12/aws-trainium3sr-decode.png
+batch: morning
+cover_style: conceptual-3d
+---
+
+# AWS 两颗芯片分工，Ergo 一秒最多吐出 2,200 个 token
+
+同一个 Ergo，常规托管版每秒生成 400 多个 token，亚马逊给它换上双芯片系统，演示上限变成了 2,200。AWS 在 re:Invent 公布的 Trainium3SR，把读提示词和写回答交给不同的硬件，想压缩的正是 Agent 一轮轮生成时最耗人的等待。
+
+## 要点速览
+
+- AWS 用 Trainium3 处理输入，用新款 SRAM 芯片加速逐 token 解码。
+- Ergo 最高每秒 2,200 个输出 token，是亚马逊在双芯片系统上披露的峰值。
+- Trainium3SR 目前为限量预览。Trainium4 UltraServer 预计在 2027 年下半年投入生产。
+- AWS 自研芯片加速的同时，仍计划在 2027 至 2028 年新增 200 万颗英伟达 GPU。
+
+## 把推理中两种最忙的活拆开
+
+聊天框里闪烁的光标，背后有两段迥异的工作。收到提示词时，模型先消化输入并建立中间缓存，这一步叫预填充。到了生成阶段，模型要用已知内容预测下一个 token，再把预测结果纳入下一轮。这一步叫解码，前一步没完，后一步就难以继续。
+
+长提示里有许多 token 可以成批处理，预填充需要足够的并行算力。逐步解码则反复访问权重和缓存，特别是交互式低批量场景，搬数据的时间很容易显出来。跑矩阵运算的大马力与贴近计算单元的高速存储，分别对这两段工作有用。
+
+AWS 让现有 Trainium3 接手预填充，再用搭载 SRAM 的新芯片加速输出。SRAM 把一部分高频数据放在计算单元附近，适合缩短访问距离。整套 Trn3SR 依然要解决状态交接和芯片协作。亚马逊的发布材料没有把芯片容量或端到端分段延迟完整摊开。
+
+![亚马逊发布的 Trainium3SR 推理系统机柜](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/content/2026/12/02/trainium3sr.jpg)
+
+*图片来源：About Amazon 自研芯片发布页，2026-12-01。*
+
+## 每秒 2,200 个 token，会让 Agent 快多少？
+
+AWS 用 Ergo 演示这套设计。官方披露，单用 Trainium3 的 Bedrock 常规服务超过每秒 400 个输出 token，接上新芯片后最高达 2,200，官方称接近常规速度的 5 倍。以生成 2,200 个 token 粗算，单看输出可以从五秒左右缩短到约一秒。
+
+真正的用户还在等首个 token、工具响应，以及任务出错后的下一轮调用。一个给工单加标签的任务可能只输出几十个 token，提速的绝对时间有限。长篇代码生成或多轮推理里，解码省下的时间会一轮轮积起来。测试和数据库查询占了大头时，收益就会被那些等待稀释。
+
+| 场景 | 发布口径 | 上线安排 |
+| --- | --- | --- |
+| Trainium3 上的 Ergo | 超过 400 输出 token/秒 | Bedrock 常规版已上线 |
+| Trainium3SR 上的 Ergo | 最高 2,200 输出 token/秒 | 限量预览 |
+| Trainium4 | 目标算力为 Trainium3 的 10 倍 | UltraServer 预计 2027 年下半年投入生产 |
+
+切分之后还有一个成本问题。输入和输出负载比例会随业务变化，长文档问答容易把前半段排满，频繁生成大段代码则可能把解码侧堆满。运营者需要让两个阶段的供给跟上实际请求，免得快的一侧一直空等。
+
+这也是限量预览值得写进标题之外的原因。预览能说明既有模型在新硬件上跑起来了，长期供给和实际并发能力还得等更多部署。客户面向终端用户报承诺时，最好按常规配置设计服务，再把 Turbo 带来的时间当作额外空间。
+
+如果两秒内用户只要看见开头，首字延迟就是关键。如果一晚要给几万份记录做分析，单位时间可处理多少请求、繁忙时是否排队，就比演示峰值更关键。发布数字是判断硬件方向的起点，批量大小、输入长度、并发和可用区都会影响团队实际拿到的性能。
+
+![现有 Trainium3 芯片产品图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/content/2026/12/02/trainium3.jpg)
+
+*图片来源：About Amazon 自研芯片发布页，2026-12-01。*
+
+## 加速器之外，还有编译、网络和 GPU
+
+AWS 同时拿出六款新的 Graviton5 实例，以及面向网络和数据搬运的 Nitro v7。推理省出来的时间，可以被编译或跑测试花掉。多个加速器并行干活时，网络同样会影响哪一批任务先返回。亚马逊这次给出的其实是一套覆盖模型、CPU 和互连的升级计划。
+
+Trainium4 是下一站。亚马逊称其目标相较 Trainium3 达到 10 倍算力、5 倍内存带宽和 2 倍内存容量。三个倍率各指不同资源，实际模型能吃到多少收益，取决于当前瓶颈在算力、数据搬运还是容量。预计投产日程也与今天能拿到的预览容量分开。
+
+![Graviton5 通用处理器产品图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/content/2026/12/02/graviton5.jpg)
+
+*图片来源：About Amazon 自研芯片发布页，2026-12-01。*
+
+AWS 还宣布 P7-Rubin 实例已全面可用，并计划在 2027 和 2028 年新增 200 万颗 NVIDIA GPU。对用 CUDA 工具链的团队，继续沿着熟悉的路径扩容更省迁移工夫。对愿意跟随 Bedrock 托管配置的团队，AWS 可以把自研模型与芯片性能一起优化。
+
+![Nitro v7 基础设施加速卡（NitroV7）](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/content/2026/12/02/nitrov7.jpg)
+
+*图片来源：About Amazon 自研芯片发布页，2026-12-01。*
+
+眼下最容易看到收益的是输出量大、重复频率高的任务。等更多模型获适配、Turbo 定价公开，再看这套设计能否同时推低单次任务成本和排队时长。双芯片的商业机会，藏在一批真实任务能早多久做完。
+
+## 来源
+
+- [About Amazon 自研芯片发布与供货时间表](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [AWS News Blog 基础设施与 GPU 扩容](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/)
+- [Amazon Ergo 发布数据与 Turbo 说明](https://www.aboutamazon.com/amazon-ergo)
+- [AWS Bedrock 的 Ergo 可用区域](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/)
