@@ -1,0 +1,89 @@
+---
+title: "Harness² 登 Python 榜第 9：8 类组件随任务改"
+date: "2026-12-12"
+weekday: "星期六"
+slug: "harness2-agent-recursion-2026-12-12"
+category: "github-trending"
+description: "用零模型凭据的演示理解两种递归，看固定模型怎样按任务执行证据改进外层配置。"
+cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261212-harness2.png"
+batch: "noon"
+cover_style: "data-visual"
+---
+
+# Harness² 登 Python 榜第 9：8 类组件随任务改
+
+同一个模型，给它一份新任务说明和几条合适的工具指引，就可能少走半圈弯路。Google Research 的 Harness² 把这个过程变成一套可重复的实验：代理先跑题，再试几种新做法，从执行差异里挑出值得留下的改动。12 月 12 日上午，该仓库在 GitHub Trending 的 Python 日榜排第 9，28,077 星，榜单显示今日新增 187 星。
+
+## 要点速览
+
+- **模型权重保持固定**，调整的是系统提示、工具指引、记忆、技能等八类外层配置。
+- **当前任务也有反馈**，框架让候选配置跑同一题，比较它们的真实动作和产物。
+- **能横向试多路，也能纵向接着改**，两种模式用同一个递归预算参数。
+- **零模型凭据的本地演示**，先跑 Demo 看两条路线怎么留下执行记录。
+
+## 给 Agent 改的是工作台
+
+常见做法是碰到一次坏结果，就往系统提示里添一句「请仔细」。多写几轮以后，提示越堆越长，谁也说不清哪条规则帮了忙。Harness² 把提示、工具说明和技能当作可独立修改的部件，再让候选版本在同一个任务上跑一遍。
+
+框架把模型外围列成八类：系统提示、约束、记忆、工具指引、子代理、技能、脚本和插件。比如做一份结构化材料，出错可能因为代理没读清字段，也可能因为工具给出了一堆无关输入。把字段规则写进技能，与把解析方法放进工具指引，是两条可以单独比较的路。
+
+![八类可编辑 Harness 组件与运行位置](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261212-harness2-components.png)
+
+*图片来源：Google Research Harness² 仓库组件图（查阅），2026-12-12。*
+
+## 先出场，再试招，最后留一份做法
+
+任务开始时，执行器先用现有配置跑一次。外层编辑器读执行记录，提出通用或领域专属修改。框架把候选配置放回这道题再跑，看工具调用、执行过程和产物如何变化，最后根据候选运行的证据合成改进配置。
+
+比如做一份会议附件摘要，一条候选规则要求先列出附件清单，另一条要求每项结论都留出处。两个版本会产生不同的执行过程，前者可能减少漏读，后者可能让结果更容易回到原文。文章里的会议例子用于解释机制，仓库已有的基准任务另有数据和评分器。
+
+做完一题，还有第二层循环。框架把采用过的配置和有执行证据的经验留给后续任务，帮助外层编辑器选择改法。跨任务积累的东西是配置和经验；推理使用的模型权重仍然固定。
+
+![任务内和任务间两层递归的官方流程图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261212-harness2-harness2_pipeline.png)
+
+*图片来源：Google Research Harness² 仓库流程图（查阅），2026-12-12。*
+
+## 一次走两条路，还是沿一条路深挖
+
+| 路线 | 执行方式 | 更适合的起点 |
+| --- | --- | --- |
+| 并行 | 从同一任务试多个候选，再合成 | 面对几条都说得通的改法 |
+| 串行 | 把上一轮改好的配置带入下一轮 | 已发现一个明显问题，想接着往下拆 |
+
+并行预算设为 K 时，会试跑 K 个通用候选和 K 个领域候选，再合成 K 份结果。串行则把上一轮配置和证据带进下一轮。两种都要多跑候选，调用成本和耗时会随任务、预算和执行器变化。实际用时可以先留好起始版本，再记录每轮多花的调用有没换来更好的交付物。
+
+![并行与串行递归的官方对比图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261212-harness2-harness2_recursion_modes.png)
+
+*图片来源：Google Research Harness² 仓库递归模式图（查阅），2026-12-12。*
+
+## 第一轮用本地 Demo
+
+在 Linux 准备 Git 和 uv，克隆官方仓库并进入目录。README 的入口如下，uv 会准备 Python 3.12 环境：
+
+```bash
+uv venv --python 3.12 .venv
+source .venv/bin/activate
+uv pip install -e '.[render]'
+harness2-demo --output runs/demo --k 2
+```
+
+本地 Demo 用确定性的编辑逻辑和真实 Python 执行来演示两种递归，无需模型凭据。先看 `runs/demo` 里的产物，从同一任务对照第一次执行、候选分支和最终结果。把预算从 2 换成 1 再跑到另一输出目录，两次保留下来的记录就能直接比较。
+
+接入论文基准是下一步。项目提供 JobBench、法律任务 LAB 和 WorkBuddy-Bench，支持 OpenCode 与 Codex 执行器。按官方安装说明补依赖与模型配置，先用小任务集控制调用成本。示例从 `--k 1` 起步，`--dry-run` 可预览选中的任务而不调用模型。
+
+作者在四种模型与 Harness 配置、三个基准上报告了单步结果。最大提升分别是 WorkBuddy-Bench 11.5 分、JobBench 4.5 分，以及 LAB 部分通过率 11.8 个百分点。每个最大值都来自相应实验配置。结果以任务集为边界，不能直接换算成你团队节省的工时。
+
+如果一开始就把多套配置丢给不同规模的模型，结果会很难解释。第一轮实验可以限制在同模型、同输入、同成本口径，把改动写成一条能指出来由的差异。即使得分原地不动，你也能看到代理是漏读了一条材料，还是调用工具太晚。
+
+做团队内部试点时，可以把「每轮都先列出附件」和「仅遇到交叉引用才追踪来源」写成两个备选规则，用几份结构相近的公开样本起步。看最后的文本是否更完整，也留意代理为每次例行检查多打开了多少文件。有时通用规则让边缘样本变好，却拖长了大多数普通任务。
+
+经验累积也要留回旋余地。连续几题碰巧来自同一个领域时，经验容易过度贴合那类材料。把后来才拿到的新样本留到最后，用同一份基线回跑一次，才能分辨是流程变通用了，还是它只是熟悉了前几份材料。
+
+Harness² 最实用的视角，是把代理外层从一次写死的提示词，变成能跟着任务证据迭代的一组配置。
+
+## 来源
+
+- [GitHub Trending Python 日榜](https://github.com/trending/python?since=daily)
+- [Google Research Harness² 仓库和本地 Demo](https://github.com/google-research/harness2)
+- [Harness² 论文](https://arxiv.org/abs/2610.14224)
+- [Harness² 基准指南](https://github.com/google-research/harness2/blob/main/docs/BENCHMARKS.md)
