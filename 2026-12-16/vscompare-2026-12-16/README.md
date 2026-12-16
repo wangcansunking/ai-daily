@@ -42,7 +42,7 @@ cover_style: "concept-3d"
 
 ![VS Code 模型选择器中的天平入口](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-code-1.jpg)
 
-*图片来源：VS Code 官方文档 · Compare model results · VS Code 模型选择器中的天平入口（访问），2026-12-16。*
+*图片来源：VS Code 官方文档。*
 
 如果只想讨论方案，先用支持快速聊天的代理开一场不带文件夹的对话。它不会创建工作树。把上面的四种输入贴进去，要求双方各给一个函数和一段解释。
 
@@ -56,7 +56,7 @@ cover_style: "concept-3d"
 
 ![VS Code 提示输入框与并发运行按钮](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-code-2.jpg)
 
-*图片来源：VS Code 官方文档 · Compare model results · VS Code 提示输入框与并发运行按钮（访问），2026-12-16。*
+*图片来源：VS Code 官方文档。*
 
 ## 把这段话交给两边
 
@@ -72,7 +72,7 @@ cover_style: "concept-3d"
 
 ![VS Code 两路会话并排运行](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-code-3.jpg)
 
-*图片来源：VS Code 官方文档 · Compare model results · VS Code 两路会话并排运行（访问），2026-12-16。*
+*图片来源：VS Code 官方文档。*
 
 仓库比较从已经提交的版本起步。原工作区里那几行刚改的代码不会跟过去，被 Git 忽略的依赖也可能缺席。两边都卡在启动阶段时，先补好工作树环境，换模型往往白花力气。
 
@@ -90,7 +90,7 @@ cover_style: "concept-3d"
 
 ![VS Code 评委推荐结果和合成入口](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-code-4.jpg)
 
-*图片来源：VS Code 官方文档 · Compare model results · VS Code 评委推荐结果和合成入口（访问），2026-12-16。*
+*图片来源：VS Code 官方文档。*
 
 ## 选一份继续写，还是再合一版
 

@@ -29,7 +29,7 @@ cover_style: "minimalist-still-life"
 
 ![LocalSend 手机接收页的设备别名](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-localsend-4.jpg)
 
-*图片来源：LocalSend 官网 · LocalSend 手机接收页的设备别名（访问），2026-12-16。*
+*图片来源：LocalSend 官网。*
 
 第一次用，建议只传一张无关紧要的截图。确认落到了自己手里的手机，再把大文件加进来。碰上办公室里同时开着十几台设备，认名字比猜哪台才是自己的手机省事得多。
 
@@ -37,7 +37,7 @@ LocalSend 的下载列表横跨 Windows、macOS、Linux、Android、iOS 和 Fire
 
 ![LocalSend iPhone 接收文件进度](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-localsend-1.jpg)
 
-*图片来源：localsend/localsend · LocalSend iPhone 接收文件进度（访问），2026-12-16。*
+*图片来源：localsend/localsend。*
 
 最实用的一点藏在接收端。假如演示录像已经提前拷过，手机只缺讲稿文件，接收端可以按协议只收选中的文件。发送端也就不用白白把大视频再推一遍。
 
@@ -57,7 +57,7 @@ LocalSend 把找人和送文件拆开了。设备启动时，默认会在局域�
 
 ![LocalSend 桌面端多文件接收进度](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-localsend-3.jpg)
 
-*图片来源：LocalSend 官网 · LocalSend 桌面端多文件接收进度（访问），2026-12-16。*
+*图片来源：LocalSend 官网。*
 
 这里有个隐私细节。对方在点接收之前就可能看到文件名。哪怕最终取消，叫作“某客户未公开报价”的表格也已经暴露了一部分信息。所以先认准设备，再按发送。
 
@@ -81,7 +81,7 @@ LocalSend 把找人和送文件拆开了。设备启动时，默认会在局域�
 
 ![LocalSend Windows 桌面传输列表](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-localsend-2.jpg)
 
-*图片来源：localsend/localsend · LocalSend Windows 桌面传输列表（访问），2026-12-16。*
+*图片来源：localsend/localsend。*
 
 ## 顺手把版本号也发过去
 

@@ -29,7 +29,7 @@ cover_style: "magazine-collage"
 
 ![Horizon 屋顶俯瞰村庄的游戏画面](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-horizon-1.jpg)
 
-*图片来源：horizon-rust/horizon · Horizon 屋顶俯瞰村庄的游戏画面（访问），2026-12-16。*
+*图片来源：horizon-rust/horizon，2026-11-15。*
 
 项目把客户端和游戏逻辑拆成一个个子系统，用 Rust 重写，再把相同输入交给新旧实现，比较输出。开发者把这套做法称为差分测试。
 
@@ -41,9 +41,9 @@ cover_style: "magazine-collage"
 
 项目组公布了三台机器的对照结果。最有参考价值的一台，用的是酷睿 i7-7500U 和 HD Graphics 620 核显。按处理器年纪算，这台电脑已经快十岁了。
 
-![项目组展示的同款处理器 ThinkPad 示意图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-horizon-2.jpg)
+![Horizon 基准测试配图：项目组展示的同款处理器 ThinkPad](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-horizon-2.jpg)
 
-*图片来源：Horizon 三机基准测试与测量方法 · 项目组展示的同款处理器 ThinkPad 示意图（访问），2026-12-16。*
+*图片来源：Horizon 项目官网。*
 
 这组数据测于 10 月 22 日，系统是 Linux，内存有 32 GB。测试机没有接屏幕，两边都在合成器里绘制 1280 × 720 的窗口，关闭垂直同步，也不锁帧。
 
@@ -63,7 +63,7 @@ cover_style: "magazine-collage"
 
 ![Horizon 樱花林和水面光照](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-horizon-3.jpg)
 
-*图片来源：Horizon 项目官网 · Horizon 樱花林和水面光照（访问），2026-12-16。*
+*图片来源：Horizon 项目官网。*
 
 ## 一分钟卡 242 次，为什么还有 209 帧
 
@@ -84,7 +84,7 @@ cover_style: "magazine-collage"
 
 ![Horizon 水下地形与生物](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-horizon-4.jpg)
 
-*图片来源：Horizon 项目官网 · Horizon 水下地形与生物（访问），2026-12-16。*
+*图片来源：Horizon 项目官网。*
 
 游戏本身运行时不依赖 Java，但仍要从你购买的游戏中准备资源。仓库里没有打包好的原版素材，Horizon 也有自己的模组系统，旧整合包能否照搬要另说。
 
