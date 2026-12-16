@@ -27,25 +27,13 @@ cover_style: "magazine-collage"
 
 它在发出第一个音之前，先把段落、速度、乐器和歌词排到时间轴上。用户能框出几秒钟重写唱词，也能保留原唱和旋律，把整首歌从海岛流行换成节奏布鲁斯。
 
-![Lyria 4 Inpaint 局部编辑选区演示](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-edit-inpaint.jpg)
-
-*图片来源：Google DeepMind Lyria 4，2026-12-15。*
-
 成曲最长 5 分钟，按 48kHz 输出。想动分轨可以进 Flow Music。Gemini 应用的首批 Ultra 用户能上传音频，编辑功能还得等。开发者走 API，现阶段只能上传器乐素材。
 
 ## 英伟达的 80 亿参数模型，一个字也不用写
 
 “这封投诉该派给谁？”给 Nemotron 3.5 Decision 一封邮件、一句话和几个人选，它就给每个候选项打出概率。拿不准的来信，可以交给人来分。
 
-![决策模型输入和概率输出示意图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-n3.jpg)
-
-*图片来源：英伟达技术博客，2026-12-15。*
-
 在 Decision Index 测试里，一张 RTX PRO 6000 显卡跑出了约 18 毫秒的单次判定中位延迟。同一封信还要分轻重缓急、判断是否缺材料，吞吐模式能一次读完，同时回答。
-
-![EXO Labs 在 DGX Spark 上的速度与得分对比图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-n5.jpg)
-
-*图片来源：英伟达技术博客，2026-12-15。*
 
 银行助手的数字更贴近等待体验。Thoughtworks 把逐项推理的 Lightning 换成 Decision，一条消息的整套检查从 14.2 秒降到 0.48 秒。66 次隐藏提示注入里，它发现了 59 次。
 
@@ -54,6 +42,10 @@ cover_style: "magazine-collage"
 给一款新品剪 60 秒短片，片尾忽然要换一句广告词。新版 Flow 允许单改片尾字幕，也能换掉一个镜头、挪动旁白的入点，之前剪好的部分可以保留。
 
 它能根据参考图规划分镜，生成多镜头画面，用 Lyria 串起连续的背景音乐，再把成片调整成横屏、竖屏和方形。预览先向符合条件的成年 AI Ultra 用户开放，入口在桌面网页。
+
+![Google Flow agent 多镜头视频、配音配乐与动态图形创作界面](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-daily-flow.jpg)
+
+*图片来源：Google Labs 新版 Flow 官方博客，2026-12-15。*
 
 ## OpenAI 公布企业使用数据，半年间智能体占比翻倍
 
@@ -79,6 +71,10 @@ OpenAI 把 Codex、ChatGPT Work 和 Dots 归在智能体产品里。到 11 月�
 据 IT 之家报道，Hy3D 3.6 flash 已登陆腾讯云 TokenHub 和游戏资产平台 LAP。几何模型生成用时 20 秒，纹理生成用时 60 秒。
 
 用一张或多张图片生成几何体，腾讯给出的调用成本比 3.6 版低 60%。做游戏道具时，可以先摊开几版轮廓，让美术挑中造型再花时间做表面细节。
+
+![混元 Hy3D 3.6 flash 与 3.6 的几何白模和纹理效果对比](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261216-daily-hy3d.jpg)
+
+*图片来源：IT 之家混元 Hy3D 3.6 flash 报道，2026-12-15。*
 
 ### CodeBuddy 更名，编程助手能自己打开网页试用
 
