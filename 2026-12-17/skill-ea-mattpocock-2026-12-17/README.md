@@ -14,7 +14,7 @@ cover_style: "conceptual-3d"
 
 让 AI 读完源码、写一份 README 再提交，它叫来另一个 Agent。另开一个会话，问某个文件有多少行，它自己就答了。
 
-Matt Pocock 的助理技能改名为 ea，改名申请里附了这两道试题。两道题各跑三次，最有意思的差别出在数行数上。
+Matt Pocock 的助理技能改名为 ea，改名申请里附了这两道试题。旧版、新版各将每道题跑了三次，最有意思的差别出在数行数上。
 
 ## 要点速览
 
@@ -26,13 +26,13 @@ Matt Pocock 的助理技能改名为 ea，改名申请里附了这两道试题�
 
 ea 是 executive assistant 的缩写。TypeScript 讲师 Matt Pocock 在 10 月 5 日把这份实验性技能放进仓库，当时给它起的名字是「幕僚长」。
 
-两个月后，名字缩到两个字母。合并请求保留了分工、记忆和处理阻碍三个章节的原文。变化落在用户和模型最先读到的地方，包括技能名称和描述。
+12 月 15 日，PR #1612 将原名 chief-of-staff 改为 ea；它仍是 in-progress 实验版（Beta），不是稳定插件的一部分。合并请求保留了分工、记忆和处理阻碍三个章节的原文。变化落在用户和模型最先读到的地方，包括技能名称和描述。
 
 ![GitHub 上 ea 的文件目录](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261217-github-skill-dir.png)
 
 *图片来源：mattpocock/skills 仓库。*
 
-试验者在全新的 Claude Code 会话里跑 Sonnet 5.5，每轮都换一个新仓库。把两道题的结果放在一起，就能看出这次改名究竟伴随了多大的行为变化。
+PR #1612 记录了一次上游自测：用 Sonnet 5.5，在全新的 Claude Code 会话和仓库里，旧版、新版各将每道题跑了三次。本文未独立复跑。把两道题的结果放在一起，就能看出这次改名究竟伴随了多大的行为变化。
 
 | 任务 | 旧版三次 | ea 三次 |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ ea 是 executive assistant 的缩写。TypeScript 讲师 Matt Pocock 在 10 月 
 
 ## 装了插件，为什么找不到它
 
-Matt 把 ea 放在 skills/in-progress/ea。它仍是 in-progress 实验版（Beta），不随稳定插件分发，技能可能随时改动或撤下。
+Matt 把 ea 放在 skills/in-progress/ea。截至北京时间 12-17 13:30，mattpocock/skills 整个仓库有 349,895 星；这不是 ea 单独的热度。它仍是 in-progress 实验版（Beta），不随稳定插件分发，技能可能随时改动或撤下。
 
 ![实验目录说明及单独安装命令](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261217-github-in-progress.png)
 
