@@ -1,5 +1,5 @@
 ---
-title: "Copilot 公测 MCP Apps，边聊边画架构图"
+title: "Copilot 桌面端公测 MCP Apps，边聊边画架构图"
 date: "2026-12-17"
 weekday: "星期四"
 slug: "copilot-desktop-mcp-apps-excalidraw-2026-12-17"
@@ -10,7 +10,7 @@ batch: "noon"
 cover_style: "minimal-still-life"
 ---
 
-# Copilot 公测 MCP Apps，边聊边画架构图
+# Copilot 桌面端公测 MCP Apps，边聊边画架构图
 
 让 Copilot 画一张架构图，接着聊几轮缓存和数据库，最先画的那张图就被挤到了屏幕上方。等你想问“这根箭头是不是画反了”，还得往回翻。
 
@@ -20,7 +20,7 @@ GitHub Copilot 桌面端开始公开预览 MCP Apps。接上 Excalidraw 后，�
 
 - 工具要返回 MCP App，对话里才会出现交互界面。其他工具仍照常返回结果。
 - 只有部分视图会显示 Open in side panel。后续对话能否直接更新原图，GitHub 没有作出保证。
-- 接入步骤来自官方文档，未在本机试跑。示例使用远程服务，全程只画虚构的用户、API 服务和数据库。
+- 接入步骤来自官方文档，未在本机试跑。示例使用远程服务，只使用虚构组件：先画用户、API 服务和数据库，再加入缓存。
 
 ## 一张图可以留在问题旁边
 
@@ -46,7 +46,7 @@ GitHub Copilot 桌面端开始公开预览 MCP Apps。接上 Excalidraw 后，�
 
 1. 点击 Customize，再进 MCP。先在 Installed 里找 Excalidraw，已有配置就不用重复添加。
 2. 如果没有，选择添加自定义服务器。名称可填 excalidraw，远程地址填 `https://mcp.excalidraw.com`，按界面提示完成安装。
-3. 打开 Settings → Experimental，在 Sessions 下找到 MCP Apps，确认开关已开启。修改设置后重启应用，再开一个会话。
+3. 打开 Settings → Experimental，在 Sessions 下确认 MCP Apps 已开启。然后新建一个会话，按下文尝试。
 
 ![Copilot 官方文档中的服务器安装入口与侧栏条件](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261217-copilot2.png)
 
