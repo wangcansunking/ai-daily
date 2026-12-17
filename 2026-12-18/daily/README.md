@@ -16,9 +16,11 @@ Mistral 把约 950 亿参数的新模型叫作 Nano，称一张数据中心显�
 
 ## 要点速览
 
-- Mistral 5 两款预览模型开放权重，商业使用有条件。Nano 的单卡能力来自厂商说明。
-- Meta 开放实时语音 API，通话 10 分钟收 0.20 美元会话费，后台推理另计。
-- 腾讯混元支持框选改图。一加 Turbo 7 Pro 今天 10 点开售，标配可拆风扇壳。
+- Mistral 5 两款预览模型开放权重，商用有条件。厂商称 Nano 可单卡运行。
+- Meta 实时语音 API 每 10 分钟会话费 0.20 美元，后台推理另计。
+- Anthropic 资助上限 1 亿美元，猜想待验证；美国商务部的限芯规则仍在起草。
+- 上海跨平台订单协同是政策方向，阿里 300 亿元是媒体报道的 ARR，不是财报营收。
+- 一加 Turbo 7 Pro 18 日 10 点开售，标配可拆风扇壳。
 
 ## 海外大厂
 
@@ -70,7 +72,7 @@ Claude Conjectures 公开了数百项由 Claude 协助提出的科学猜想。�
 
 方案支持电商企业用智能体做客服、营销和直播，还提出推动跨平台订单、库存和支付协同。跨平台下单仍是政策方向。
 
-### 阿里披露模型和应用服务收入规模
+### 据新华财经：阿里 MaaS ARR 突破 300 亿元
 
 据新华财经报道，阿里巴巴 MaaS 年化经常性收入（ARR）突破 300 亿元，涵盖模型 API 调用和 AI 原生软件订阅。ARR 不等于财报营收。
 
@@ -106,11 +108,13 @@ Claude Conjectures 公开了数百项由 Claude 协助提出的科学猜想。�
 
 谷歌自测的 27 项医学影像和临床文本基准中，有 26 项超过 MedSigLIP。最小端侧版本不到 200 MB。它帮人查找相似记录，不能据此给患者下诊断。
 
-**马斯克说要先假定会失败。** 北京时间 12 月 17 日 08:45，马斯克在 X 上回应一则转述 ARK 推演的帖子，“人总该先假定失败才是默认结果，以免自满，或把成功当成理所当然。”
+**马斯克说要先假定会失败。** 北京时间 12 月 17 日 08:45，他在 X 上回复：“人总该先假定失败才是默认结果，以免自满，或把成功当成理所当然。”
 
-ARK 设定的 81 种情景里，SpaceX 在 80 种中领先。情景数不能直接换算成胜率，马斯克也没有为结果背书。
+据被马斯克回复的 Niki Georgiev 转述，ARK 的模拟中，SpaceX 在 81 种情景里赢了 80 种；这不是胜率预测，也不代表马斯克认同模拟结果。
 
 ## 🧩 热门 Skill
+
+GitHub 数据截至北京时间 12 月 18 日 03:56–03:58。
 
 [Garry Tan 的 /complexity-killer](https://github.com/garrytan/gstack/tree/main/complexity-killer) 找出持续集成、钩子和文档中维护成本高的环节，按影响和回滚难度给建议，只读不删改。12 月 17 日通过 PR #5544 新增，144,624 星属于整个 gstack 仓库。
 
@@ -118,13 +122,11 @@ ARK 设定的 81 种情景里，SpaceX 在 80 种中领先。情景数不能直�
 
 ## 📦 GitHub Trending
 
-[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) 有 2,897 星，TypeScript 日榜第 5，今日新增 670 星，周榜第 8，本周新增 829 星。12 月 16 日发布的 v3.0.0 能让编程助手把短片简报做成可编辑的动效项目，连配乐卡点也能调。
+[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) 2,897 星；TypeScript 日榜第 5（+670），TypeScript 周榜第 8（+829）。12 月 16 日发布的 v3.0.0 让编程助手把短片简报转成可编辑动效，可调配乐卡点。
 
-[cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os) 有 12,081 星，TypeScript 日榜第 14，今日新增 58 星。Cloudflare 把内部 AI 工作台开放出来，智能体能在沙箱里做应用，向外写入数据可留给人审批。README 标明这是早期开放版。
+[cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os) 12,081 星，TypeScript 日榜第 14（+58）。内部 AI 工作台现已开放，智能体可在沙箱开发应用，对外写入可由人审批。README 注明为早期开放版。
 
-[future-agi/future-agi](https://github.com/future-agi/future-agi) 有 3,023 星，Python 周榜第 10，本周新增 660 星。它支持自托管，能记录智能体的执行轨迹，用模拟用户复现故障。
-
-如果团队刚接入语音助手，可以先把一次失败的改签对话留下来，下一版上线前再让它接一遍这通电话。
+[future-agi/future-agi](https://github.com/future-agi/future-agi) 3,023 星，Python 周榜第 10（+660）。支持自托管，可记录智能体轨迹，用模拟用户复现故障。
 
 ## 来源
 
@@ -150,7 +152,7 @@ ARK 设定的 81 种情景里，SpaceX 在 80 种中领先。情景数不能直�
 - [gstack PR #5544](https://github.com/garrytan/gstack/pull/5544)
 - [Gemini Skills PR #109](https://github.com/google-gemini/gemini-skills/pull/109)
 - [TypeScript 日榜](https://github.com/trending/typescript?since=daily)
-- [GitHub 周榜](https://github.com/trending?since=weekly)
+- [GitHub 周榜](https://github.com/trending/typescript?since=weekly)
 - [Python 周榜](https://github.com/trending/python?since=weekly)
 - [cinetic v3.0.0](https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0)
 - [Cloudflare OS](https://github.com/cloudflare/cloudflare-os)

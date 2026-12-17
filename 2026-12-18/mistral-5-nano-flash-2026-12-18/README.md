@@ -12,13 +12,14 @@ cover_style: "minimal-still-life"
 
 # Mistral 5 Nano 单卡装下 950 亿参数？
 
-把 950 亿参数塞进一张显卡，Mistral 给出的答案是能。翻到模型卡，硬件要求那一栏写着 H100 或 H200。至于一张卡能同时招呼多少用户，得从另一组数字算起。
+Mistral 称 Nano 可在单张 Hopper GPU 运行。模型卡列出单张 H100 或 H200（硬件栏标注 FP8），权重精度栏为 MXFP4。本文未做单卡实测。
 
 ## 要点速览
 
-- 12 月 17 日，Mistral 5 Nano 和 Flash 开放预览权重。厂商称 Nano 可在单张英伟达 Hopper GPU 上运行，本文未做单卡实测。
+- 12 月 17 日，Mistral 5 Nano 和 Flash 开放预览权重。厂商称 Nano 可在单张英伟达 Hopper GPU 上运行，本文未做单卡实测。47.6 GB 不是部署所需显存。
 - Mistral 从自家代码库挑出 200 个任务，Flash 首次尝试通过率为 77.2%，Nano 为 68.3%。换到内部电子表格测试，两者只差 1 个百分点。
-- 预览期内，Flash 的输入和输出单价都是 Nano 的两倍。下载权重自建服务，另有商业许可条件。
+- 预览期内，Flash 的输入和输出单价都是 Nano 的两倍。
+- 两款是预览版，按带商业条件的定制开放权重许可发布；自建前先看 MaaS 与收入门槛及其例外。
 
 ## 70 亿参数在忙，另外 880 亿放在哪儿？
 
@@ -33,13 +34,13 @@ Mistral 7B 的名字说的是整个模型的规模。Nano 采用混合专家架�
 | 总参数 | 950 亿 | 4220 亿 |
 | 每个 token 激活 | 70 亿 | 240 亿 |
 
-拿 Nano 做个粗算。假设每个参数都用 16 位保存，952 亿个参数光权重就要 190.4 GB。换成每个参数 4 位，裸数据就缩到 47.6 GB。这里按十进制计算。
+按十进制计算，Nano 的 952 亿个参数若每个用 16 位保存，光权重就要 190.4 GB。
 
-模型卡的精度栏写的是 MXFP4。上面的除法省去了量化所需的缩放信息，也没算运行时的临时空间。拿 47.6 GB 去挑一张 48 GB 显卡，余量显然很紧。
+47.6 GB 是把全部 952 亿参数按 4 位等宽存储的理想裸权重估算，不含量化元数据、KV 缓存和运行时开销，不能据此判断 48 GB 卡可部署。
 
 ## 百万上下文和单卡，能一起用吗？
 
-官方推荐用 Mistral 维护的 vLLM 分支。它带有配套的量化和稀疏注意力算子，加载时自动识别权重格式。启动示例把最大序列长度设为 1,048,576。
+官方推荐用 Mistral 维护的 vLLM 分支。它带有配套的量化和稀疏注意力算子，启动示例显式指定加载格式，并把最大序列长度设为 1,048,576。这个设置不能证明所有配置都能在该长度下稳定运行或维持并发。
 
 这个上限给读长文档的人留了空间。把一套代码库交给助手查错，前面读过的文件会影响后面的回答。为避免每次都从头计算，推理引擎会把一部分中间结果留在显存里。
 
@@ -83,9 +84,9 @@ Mistral 和英伟达的团队共同完成预训练，后训练由 Mistral 负责
 
 这笔差价只在用量相同的前提下成立。代码助手如果第一次改错了文件，第二轮还要读测试日志、再生成补丁。对团队来说，把重试用量也摊到最终合并的改动上，才知道哪款划算。
 
-自建还有一道分界线。按权重许可，经营条款所定义的模型即服务业务，或企业与关联方任意连续 12 个月合计收入超过 10 亿美元，原则上要另签商业许可。
+若被许可方或任一关联方经营条款定义的 MaaS，或被许可方与关联方在任意连续 12 个月内合计收入超过 10 亿美元，除第 3 条所列例外，须在使用模型或衍生物前另签商业许可。
 
-条款把仅在特定功能内嵌入模型的终端产品排除在上述服务定义之外。只供内部临时测试、评估且不向第三方开放，也有例外。收入条件仍需单独判断。
+仅把模型嵌入终端产品特定功能、或仅转发请求给别人托管的模型，不属于这里的 MaaS，但收入门槛仍适用；仅供内部临时测试、评估或跑分且不向第三方开放，以及通过 Mistral 官方产品访问的使用，则不受第 2 条要求限制。
 
 对已经有一张空闲 Hopper 的团队，最值得先跑的是上周那批没能一次合并的补丁，看看 Nano 能替同事省下多少轮返工。
 
@@ -94,7 +95,8 @@ Mistral 和英伟达的团队共同完成预训练，后训练由 Mistral 负责
 - [Mistral 发布公告、评测与预览价](https://mistral.ai/news/mistral-5/)
 - [Hugging Face 官方模型卡与运行示例](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
 - [Mistral 5 Nano 技术规格](https://docs.mistral.ai/models/mistral-5-nano)
-- [Mistral 5 权重许可原文](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md)
+- [Nano 许可第 2–3 条](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md)
+- [Flash 许可第 2–3 条](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/LICENSE.md)
 - [TechCrunch 发布报道](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
 - [WIRED 报道](https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/)
 - [Hacker News 部署讨论](https://news.ycombinator.com/item?id=50940325)
