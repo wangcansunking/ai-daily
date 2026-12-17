@@ -1,0 +1,109 @@
+---
+title: "Meta 发布 Muse 双模型，有声视频单段最长 30 秒"
+date: "2026-12-17"
+weekday: "星期四"
+slug: "meta-muse-video-image-2-2026-12-17"
+category: "big-tech-models"
+description: "Muse Video 2 能续拍和拼接，Muse Image 2 先画好首尾帧，两款模型分批开放。"
+cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261217-muse.png"
+batch: "evening"
+cover_style: "cinematic-sci-fi"
+---
+
+# Meta 发布 Muse 双模型，有声视频单段最长 30 秒
+
+镜头从柚子枝头的一罐饮料拉开，贴着果园飞出去，冲向泳池边的罐子。水花溅起，画面停在品牌标语上。
+
+这支 20 秒广告出自 Meta 的开发者示例。为了让镜头飞越果园后，观众依然认得出那罐饮料，Meta 先让图像模型画了三张图。
+
+## 要点速览
+
+- 北京时间 12 月 16 日 18 时，Meta 宣布推出 Muse Video 2 和 Muse Image 2。视频支持同步音频，单段 4 至 30 秒、720p，多段可以拼接。
+- Muse、Meta Model API 和旗下应用分批开放，各地时间表尚未核实。12 月 17 日，fal 已确认接入，Adobe 仍是预告。
+- 官方样片展示创作方法，未经独立实测。视频 API 输入、输出分开标价，两个方向各为每秒 0.08 美元。
+
+## 先把最后一帧画好
+
+Meta 为这次演示虚构了一个饮料品牌 Brightwater。起点是一张产品照，终点是一支看起来一镜到底的广告。中间那三张图，各自管一件事。
+
+![Muse 模型生成示例，饮料设定图、开场与片尾](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261217-muse-product-ad-demo.png)
+
+*图片来源：Meta 开发者博客，2026-12-15。*
+
+上图是 Meta 开发者博客里的模型生成示例。左边的产品设定图把罐身转到不同角度，给视频模型一个参照。镜头绕过去的时候，模型还能找到包装另一面该长什么样。
+
+中间是开场，阳光打在果树上，黄罐子藏在枝叶间。右边是片尾，罐子站在泳池边，画面给品牌名和广告语留出了位置。
+
+这三张静帧由 Muse Image 2 制作，接着才轮到 Muse Video 2 生成连续的 20 秒镜头。用一张照片做广告，指的是商家只需提供一张原图。
+
+客户说「最后那行字太靠边」，在静帧阶段就能把位置谈妥，省得等整个镜头跑完，才发现竖屏一裁，品牌名没了半截。
+
+当然，片尾图里字排对了，也不能保证运动中的每一帧都对。Meta 展示了选出的成品，没有交代这一条试过多少遍、淘汰了多少次。
+
+## 30 秒到了，声音怎么接
+
+Meta 在新闻稿里给了两条接着拍的路。要是镜头还没走完，可以让 Muse 往后续一段，沿用前面的动作、光线和声音。如果故事要换场，就给下一幕一张参考图或一段视频。
+
+![模型生成示例，街道上的角色](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261217-meta-muse-newsroom.png)
+
+*图片来源：Meta Newsroom，2026-12-16。*
+
+上图是 Meta Newsroom 的发布配图，属于模型生成示例。假设要给画面里的小家伙拍一段过街戏，走到路中央就停了，续拍时最怕它突然换了步子，或者街上的车声断掉。
+
+换成下一幕进咖啡馆，要求又不同。街声可以淡下去，角色的身形和颜色得跟上一幕对得上。Muse 可以把一条请求拆成多个场景，分别生成再拼起来。
+
+所以 30 秒限制的是一个片段。官方没有在这份公告里给出多段成片的最长时间，也没承诺跨镜头的角色永远不变。
+
+开发文档列出六种画幅，从 21:9 到 9:16，分辨率为 720p。除文字外，还可以提供参考图、已有视频或音频。手里有素材的人能直接从改片开始。
+
+视频模型页有个颇刁钻的例子。用户要求保留客厅和摄影机原来的运动，让汹涌的海水灌进房间，杂物漂起来，橘猫爬上椅背躲水。窗外还得出现一艘古希腊帆船。
+
+对剪片的人来说，关键的一句是「别动哪里」。保留原来的镜头轨迹，前后两段才有机会剪到一起。
+
+## 把咖啡壶的水流画对
+
+![模型生成示例，荒漠餐馆前的送货人](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261217-muse-image-2-desert-delivery.jpg)
+
+*图片来源：Meta Muse Image 2 官方图库。*
+
+西装男子捧着蛋糕站在荒漠餐馆外。这张图来自 Muse Image 2 官方图库，是模型生成示例，并非实拍。
+
+如果拿它做分镜，可以先只改天空，把正午换成傍晚。满意后，把新图作为下一轮输入，再让人物往餐馆门口走两步。分开改的好处是，一旦送货车跟着变了样，还能退回上一张。
+
+Meta 把写实感、角色一致性和信息图列为改进方向。开发者博客还放了一道更容易露馅的题，让两种咖啡壶并排工作，观众要看清水往哪儿流。
+
+演示先用图像模型画出四个阶段，每张都在上一张的基础上改，再用视频模型串成 20 秒。虹吸壶撤去热源后，咖啡液要往下回流，画面里的六处标注也得一直能读。
+
+这类片子哪怕只把流向画反一次，就会把原理教错。Meta 研究团队还说明，早期合作创作者拍片时用到了其他工具。官方展示不能当成一次输入就能复现的独立测试结果。
+
+## 哪些地方已经能用
+
+在 Instagram，用户可以用 Restyle 把照片做成发到 Stories 的短视频。Edits 增加视频特效。WhatsApp、Messenger 和 Instagram 里的 Meta AI 聊天则能用到新的生图和改图能力。
+
+看到聊天框里多了改图入口，还不能断定同一账号也能生成 30 秒有声视频。Meta 正向自家应用、Muse 和 Meta Model API 分批推送，各国开放时间和消费端额度尚未核实。
+
+12 月 17 日早上，fal 宣布两款模型已进入它的 Playground、Agent 和 API。Adobe 在 Meta 模型页的表态仍是计划引入 Firefly。
+
+Meta 的模型页列出了做这支广告可能用到的几项单价。
+
+| 模型 | 计价项 | 官方 API 单价 |
+| --- | --- | --- |
+| Muse Video 2 | 视频输入 | 0.08 美元／秒 |
+| Muse Video 2 | 视频输出 | 0.08 美元／秒 |
+| Muse Image 2 | 图片 | 0.01 美元／张 |
+
+只算生成 20 秒视频的输出，按表价是 1.60 美元。拿已有视频进去改，视频输入要另计。前面准备的图片、重做的版本也要分开考虑，不能把这个数字当成整支广告的报价。
+
+Meta 称，在 Muse 或 Meta AI 生成的图片和视频带有不可见的 Content Seal 水印，帮助旗下应用标记 AI 内容。第三方导出、转码后能否保留，公告没有给出保证。
+
+对只带着一张产品照来做广告的小店，最值得先试的一步，是把片尾那只罐子和该出现的几行字定下来。
+
+## 来源
+
+- [Meta Newsroom 发布公告](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/)
+- [视频模型文档](https://dev.meta.ai/models/muse-video)
+- [图像模型文档](https://dev.meta.ai/models/muse-image)
+- [开发者示例](https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2)
+- [研究团队样片说明](https://research.meta.ai/blog/muse-video2-and-image2)
+- [fal 接入公告](https://fal.ai/learn/devs/muse-image-2-and-muse-video-2)
+- [Engadget 对应用入口的报道](https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/)
