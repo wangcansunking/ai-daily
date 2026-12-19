@@ -1,45 +1,48 @@
 ---
-title: "GPT-Live-1.2 支持实时视频，Google 派 25 个 AI 试玩找漏洞 | AI 日报 | 2026-12-19"
+title: "GPT-Live-1.2 支持实时视频，Google 演示 25 个 AI 找游戏漏洞 | AI 日报 | 2026-12-19"
 date: "2026-12-19"
 weekday: "星期六"
 slug: "ai-daily-2026-12-19"
 category: "ai-daily"
-description: "ChatGPT 能边看屏幕边聊，Gemini Helium 并行试玩，B 站披露昇腾训练数据。"
+description: "ChatGPT 适用付费套餐支持视频共享，Google 演示 Gemini Helium 并行试玩，B 站披露昇腾训练数据。"
 cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261219-daily.png"
 batch: "morning"
 cover_style: "news-photo"
 ---
 
-# GPT-Live-1.2 支持实时视频，Google 派 25 个 AI 试玩找漏洞 | AI 日报 | 2026-12-19
+# GPT-Live-1.2 支持实时视频，Google 演示 25 个 AI 找游戏漏洞 | AI 日报 | 2026-12-19
 
-手机镜头对准拆开的相机，你可以一边拧螺丝，一边问 ChatGPT 下一步装哪块零件。OpenAI 把实时视频接进新语音模型，Google 则让 25 个 Gemini 同时进一款游戏找漏洞。
+修相机时，可开摄像头问 ChatGPT 怎么装。Google 演示了 25 个 Gemini 同时找游戏漏洞。
 
 ## 要点速览
 
-- GPT-Live-1.2 支持手机摄像头和屏幕共享，Free 和 Go 默认用不带视频的 Quip。
-- Google 推出 Gemini Helium，GitHub Copilot 按套餐分批开放。
-- B 站团队自测中，指定训练环节吞吐提升 64.61%。巨日禄拟减少对 Seedance 的依赖，切换进度未独立证实。
+- ChatGPT 适用付费套餐支持摄像头和屏幕共享，Free 和 Go 默认用不带视频的 Quip。
+- Gemini Helium 在 GitHub Copilot 仅适用按量套餐、分批上线。
+- B 站团队自测：IndexTTS 2.5 的 T2S 自监督训练指定环节吞吐提升 64.61%，不是整模型训练或生成提速。
+- 据第一财经报道，巨日禄拟降低对 Seedance 的依赖，切换进度未独立证实。
+- 中石油 12 月 18 日披露近日在无人实验室完成模型应用验证，未公布具体日。
 - 地平线发布征程 7P，计划明年推向市场。vivo S70 系列开售，3399 元起。
+- 星数为仓库总星数。已有 Skill /autoplan 随正式版更新，anarlog 新版未正式发布。
 
 ## 海外大厂
 
-### ChatGPT 能跟着你的屏幕一步步讲
+### ChatGPT 支持实时视频
 
-OpenAI 发布 GPT-Live-1.2。ChatGPT 的 Plus、Pro、Business 和 Enterprise 用户默认用上新语音模型，在 iOS 和 Android 上可以打开摄像头，或直接共享屏幕。
+OpenAI 发布 GPT-Live-1.2。ChatGPT Plus、Pro、Business 和 Enterprise 默认用这款语音模型，iOS 和 Android 可开摄像头或共享屏幕。
 
 Free 和 Go 默认使用 GPT-Live-1.2 Quip，不含视频功能。
 
-开发者可通过 API 接入全双工对话。视频只作输入，模型用语音回答。共享视频期间每分钟 0.07 美元，后台模型和工具另计。
+API 支持全双工对话。视频只作输入，模型可用语音回答。共享视频每分钟 0.07 美元，后台模型和工具另计。
 
-### Google 派 25 个助手试玩
+### Google 演示并行试玩
 
-演示中，Gemini Neon 派出 25 个 Helium 实例，并行试玩一款 3D 网页游戏，再由 Neon 汇总报告、修掉 4 个问题并回放验证。
+Gemini Neon 派出 25 个 Helium 实例并行试玩 3D 网页游戏，汇总报告、修复 4 处问题并回放验证。
 
-Gemini Helium 每百万输入、输出 token 分别收 1.50 和 7.50 美元，输入、思考与输出合计可用 1,048,576 个 token。GitHub Copilot 正分批上线，仅限适用的按量计费套餐。
+Gemini Helium 每百万输入、输出 token 分别为 1.50、7.50 美元，输入、思考和输出合计上限为 1,048,576 个 token。GitHub Copilot 分批上线，仅限适用的按量计费套餐。
 
-### 英伟达董事会披露黄仁勋复职前的沟通
+### 英伟达董事会回函内容见报
 
-据 Tom’s Hardware 转述《纽约时报》，英伟达董事会在给美国参议员的回信中称，黄仁勋离任时没有明确接班人，还披露了他与特朗普政府官员的沟通。回信原件未独立核对。
+据 Tom’s Hardware 转述《纽约时报》，英伟达董事会在给美国参议员的回函中称，黄仁勋离任时没有明确接班人，董事会代表在他离任后与特朗普政府官员沟通。回函原件未直接核对。
 
 ### Inkling 可以边聊边派活
 
@@ -49,29 +52,29 @@ Thinking Machines 有限开放实时模型 Inkling Interaction。它能边聊边
 
 ## 国内 AI
 
-### B 站把一步训练从 4.53 秒压到 2.75 秒
+### B 站 T2S 单步训练从 4.53 秒降至 2.75 秒
 
-B 站 Index SpeechTeam 公开了 IndexTTS 2.5 自回归基座在昇腾上的训练过程。长短不一的语音凑成一批，短样本处理完还得等长样本。
+B 站 Index SpeechTeam 披露 IndexTTS 2.5 自回归基座的昇腾训练过程。同批语音中，短样本得等长样本。
 
-团队固定样本顺序、全局批量等条件，分五步减少等待和重复计算。T2S 自监督训练吞吐从每秒 56.49 个样本升至 92.99 个，提升 64.61%。
+团队固定样本顺序、全局批量等，分五步减少等待和重复计算。T2S 自监督训练吞吐从每秒 56.49 个样本升至 92.99 个，提升 64.61%。
 
-这组自测没包含 S2M、声码器和 GRPO，也推不出用户生成一段配音能快多少。
+自测不含 S2M、声码器和 GRPO，不能推算生成速度。
 
 ![IndexTTS 的语音生成模块及训练分工](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261219-indextts.png)
 
 *图片来源：鲲鹏昇腾开发者社区，2026-12-18。*
 
-### 巨日禄想把视频订单分给更多模型
+### 巨日禄拟降低对 Seedance 的依赖
 
-据第一财经报道，巨日禄创始人杰夫称，深度绑定 Seedance 会让平台在模型和流量上承压，拟接入多个模型，把精力放在自己的制作流程和服务上。
+据第一财经报道，巨日禄创始人杰夫称，深度绑定 Seedance 使平台在模型和流量上承压，拟接入多种模型，专注制作流程和服务。
 
-火山引擎相关负责人对第一财经回应，客户可以自由比较、切换模型，Seedance 将保持开放合作。凤凰网科技也报道了杰夫的表态，实际切换进度未获独立证实。
+火山引擎相关负责人向第一财经回应，客户可自由比较、切换模型，Seedance 将保持开放合作。凤凰网科技仅核对了杰夫的发文，切换进度未独立证实。
 
 ### 中石油让机器人接手移液和送检
 
-中国石油网 12 月 18 日披露，数智研究院与晨昏线科技合作，让机器人认出样品、抓住容器、按量移液，再把样品送往下一工位。
+中国石油网 12 月 18 日披露，数智研究院与晨昏线科技近日在无人实验室完成模型应用验证，未公布具体日。
 
-团队近日在无人实验室完成了模型应用验证，尚未披露生产线部署情况。
+机器人识别样品、抓取容器、定量移液并送往下一工位。生产线部署情况未披露。
 
 ![中国石油 CNPC 无人实验室机器人作业现场，李春阳摄](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261219-cnpc.png)
 
@@ -116,15 +119,15 @@ B 站 Index SpeechTeam 公开了 IndexTTS 2.5 自回归基座在昇腾上的训�
 以下星数均为整个仓库的总星数。
 
 - [taste-copywriting](https://github.com/Leonxlnx/taste-skill/tree/v2.6.0/skills/taste-copywriting) 是 Leonxlnx 在 taste-skill v2.6.0 新增的界面文案工具，帮你把含糊的按钮名换成具体动作，在报错时告诉用户下一步怎么做。仓库 130,963 星。
-- Garry Tan 的 [/autoplan](https://github.com/garrytan/gstack/tree/v1.113.0.0/autoplan) 随 gstack v1.113.0.0 更新，按风险安排方案评审，小改动默认只用一个模型，不可逆的高风险操作交给三个不同模型家族。仓库 144,836 星。
+- Garry Tan 已有的 [/autoplan](https://github.com/garrytan/gstack/tree/v1.113.0.0/autoplan) 随 gstack v1.113.0.0 正式发版更新。小改动默认一个独立评审席位，不可逆的高风险改动由三个不同模型家族评审。仓库 144,836 星。
 
 ## 📦 GitHub Trending
 
-- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) 全站日榜第 10，今日增 16 星，共 10,456 星。直接从设备录音，可在本机转写，笔记存入 SQLite。桌面版 2.0.20 还在准备中。
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) 全站日榜第 10，今日增 16 星，共 10,456 星。直接从设备录音，可在本机转写，笔记存入 SQLite。最近提交在准备桌面版 2.0.20，非正式发布。
 - [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) 全站日榜第 9，今日增 112 星，共 3,904 星。不同计算引擎可以共用一份目录，查找表、文件、函数和 AI 模型。
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential) 排 Python 周榜第 18，本周增 2,317 星，共 24,296 星。用兼容 OpenAI 的网关接托管和本地模型，按用户或智能体分配预算。
 
-想让 AI 帮忙排查手机操作问题，现在可以直接把卡住的那一屏共享给它。
+ChatGPT 适用付费套餐用户可共享手机屏幕求助。
 
 ## 来源
 

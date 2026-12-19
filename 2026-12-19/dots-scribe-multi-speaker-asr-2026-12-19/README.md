@@ -4,7 +4,7 @@ date: "2026-12-19"
 weekday: "星期六"
 slug: "dots-scribe-multi-speaker-asr-2026-12-19"
 category: "china-ai"
-description: "小红书多人转写模型上线魔搭，官方示例里的短插话恰好落在团队重叠召回率的统计范围之外。"
+description: "小红书多人转写模型上线魔搭。若真实重叠也只有官方 README 输出示例中的 0.33 秒，就低于 SOR 的 0.6 秒统计门槛。"
 cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261219-scribe.png"
 batch: "morning"
 cover_style: "minimal-still-life"
@@ -17,17 +17,18 @@ cover_style: "minimal-still-life"
 ## 要点速览
 
 - 12 月 18 日，小红书 Dots Studio 的 dots.scribe 上线魔搭。代码和权重在前一晚已有提交记录。
-- 一次推理给出每段话的说话人、起止时间和文字，两个人的时间可以重叠。
-- 在 CHiME-8 NOTSOFAR-1 单通道盲测集上，团队按自定指标测出 91.90% 的持续重叠召回率，未经独立复测。
-- 两种精度的权重包分别约 63.5 GB 和 34.5 GB，较小的一版对硬件有额外要求。
+- 一次推理输出文字、可重叠的起止时间和说话人匿名标签，不实名识别、不分离音轨。2 秒是锚点间隔，不是时间戳精度。
+- 在 CHiME-8 NOTSOFAR-1 单通道盲测集上，团队按自定指标测得持续重叠召回率（SOR）为 91.90%，非通用转写准确率，未经独立复测。
+- BF16 和 FP8 权重包分别约 63.5 GB 和 34.5 GB，体积不是最低显存。小包需硬件支持分块 FP8。
+- 独立技术报告待发，权重和代码许可不代表训练集开放。
 
 ## 1. 两个人同时开口，字幕该先打哪一句？
 
 在 Dots Studio 的中文说明里，有一段很普通的早会对话。第一个人招呼大家过一遍发布检查项，第二个人接话说，单元测试已经全部通过了。
 
-把两句话按顺序抄下来，读起来很自然。再看原始时间，第一句到第 3.18 秒才结束，第二句在第 2.85 秒就开始了。两个人有 0.33 秒在一起说话。
+按官方 README 的输出示例，两条记录在第 2.85 至 3.18 秒重叠，约 0.33 秒。下图是另一组英文对话的官方任务示意，非上述早会示例，重叠时间为 0.80 秒。
 
-![dots.scribe 重叠语音波形与对应的两条转写记录](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261219-scribe-wave.png)
+![dots.scribe 官方任务示意，非上述早会示例（英文对话重叠 0.80 秒）](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/inline/20261219-scribe-wave.png)
 
 *图片来源：Dots Studio 官方仓库，2026-12-17。*
 
@@ -57,11 +58,11 @@ dots.scribe 由 Qwen3-Omni-30B-A3B-Instruct 微调而来。为了定位每句话
 
 给视频配字幕可以导出 SRT 或 VTT。要把谁在哪段时间说过话交给另一套语音工具处理，可以导出 RTTM。若后面还要做剪辑，最好留一份原始 JSON，免得排字幕时改过的时间覆盖原记录。
 
-## 3. 那 0.33 秒，恰好不在 91.90% 里
+## 3. SOR 从多长的重叠开始算？
 
 团队给持续重叠召回率起了个简称 SOR，设了两个条件。先从人工标注里挑出至少持续 0.6 秒的重叠区间，再逐段计算，模型标出的重叠有没有覆盖这段时间的一半。
 
-比如两个人一起说了 1 秒，模型找出其中 0.5 秒，就算找到了这一段。早会示例里的 0.33 秒即使完整保留下来，也进不了这个指标的分母。
+比如两个人一起说了 1 秒，模型找出其中 0.5 秒，就算找到了这一段。若真实重叠也只有 0.33 秒，就低于 SOR 的 0.6 秒统计门槛。
 
 会议中很短的一声“不”，可能足以推翻前面的判断。要知道模型漏没漏掉这种否定，还得回听原声。
 
