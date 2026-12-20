@@ -46,7 +46,7 @@ Knolo 的做法是把资料编成 V5 Knowledge Image，用文件摘要锁定要�
 
 ![knolo-core README 架构图：知识文件、运行时、查询](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/content/2026/12/20/20261220-knolo-architecture.png)
 
-*图片来源：knolo-core 仓库 README，2026-12-14。*
+*图片来源：knolo-core 仓库 README。*
 
 三样东西别混在一起。镜像摘要用来固定文件；状态根指向相应的知识状态；回执 ID 则供你追到一次查询。接收方能自己挂载同一文件，并不意味着第一台机器上的查询回执也会自动出现在第二台机器上。
 

@@ -23,7 +23,7 @@ cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/mas
 
 ![Copilot CLI 官方入门视频的历史封面](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/content/2026/12/20/20261220-copilot-video.png)
 
-*图片来源：GitHub Blog，2026-04-11。*
+*图片来源：GitHub Blog，2026-04-10。*
 
 ## 先把目录选小一点
 
@@ -35,7 +35,7 @@ cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/mas
 
 ![Copilot CLI 历史终端界面的 Issues 标签页](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/content/2026/12/20/20261220-copilot-terminal.png)
 
-*图片来源：GitHub Changelog，2026-06-24。*
+*图片来源：GitHub Changelog，2026-06-23。*
 
 这是 GitHub 先前公布的终端界面，画面显示的是 Issues，并非 1.0.129 的授权清单。接下来的斜杠命令都要敲在 Copilot 的交互输入框里，不是在 shell 里当命令跑。
 
