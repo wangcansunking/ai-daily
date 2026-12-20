@@ -5,7 +5,7 @@ weekday: "星期日"
 slug: "ai-daily-2026-12-20"
 category: "ai-daily"
 description: "Meta 把多模态编程模型带向本地，Skydive 扩到 Windows，蔚来公布全新 ET5T 官价。"
-cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261220-daily.png"
+cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261220-daily-local-coding.png"
 batch: "morning"
 cover_style: "news-photo"
 ---
@@ -112,7 +112,7 @@ Meta 称，这些信息最早于 2027 年 3 月 31 日用于旗下应用的广�
 2. **[FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken)** — **18,088 星**｜Python 日榜 **#8，今日 +73**；本周新增未取到｜最近提交：[12-18 08:27](https://github.com/FlashML-org/FreeToken/commit/74060703679d958bd426499e2527accf44992043)。用 CPU/GPU 协同与专家缓存，在消费级硬件上运行开放权重的 MoE 模型，提供 Windows/Linux 桌面端。
 3. **[monid-ai/monid](https://github.com/monid-ai/monid)** — **6,020 星**｜TypeScript 周榜 **#7，本周 +544**；今日新增未取到｜最近提交：[12-18 15:50](https://github.com/monid-ai/monid/commit/f756388227aa716c0b46e3adf7d2270ab0236060)。把不同供应商的搜索、图像和音视频工具接入同一 API；开源仓库是连接器层，Agent 可按价格、可用性和延迟选工具。
 
-这轮更新把两个原先绕不开的步骤省了下来：不用为 Skydive 换到 Mac，也不用自己给 WorkBuddy 接千问 API。
+Skydive 的合资格用户现在也能在 Windows 上试用；据观察者网报道，WorkBuddy 已内置 Qwen4-Max，现阶段订阅用户优先。
 
 ## 来源
 
