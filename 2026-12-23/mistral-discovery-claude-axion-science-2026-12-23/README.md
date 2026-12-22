@@ -1,0 +1,118 @@
+---
+title: "Claude 帮伯克利把 1 亿美元探测器估价砍半"
+date: "2026-12-23"
+weekday: "星期三"
+slug: "mistral-discovery-claude-axion-science-2026-12-23"
+category: "big-tech-models"
+description: "伯克利用 Claude 改写模拟软件，找到更便宜的磁体方案，也花了一周排除模型擅加的限制。"
+cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261223-cal.png"
+batch: "morning"
+cover_style: "news-photo"
+---
+
+# Claude 帮伯克利把 1 亿美元探测器估价砍半
+
+伯克利物理学家 Ben Safdi 请 Claude 帮忙找一种便宜的暗物质探测器设计。
+
+模型先给实验室安了一道 12 米高的天花板，一种候选方案还没开始比就出局了。没人提过这道限高。
+
+## 要点速览
+
+- Mistral 公布约 12 人的 Discovery 团队，与法国巴黎综合理工学院合作的两篇论文仍是预印本，未经同行评审。
+- 伯克利团队用 Claude 写建模软件，估算全尺寸探测器有望把约 1 亿美元的建造成本压低一半，项目尚未获资助。
+- 半米高的样机正在装配，计划 2027 年初首次运行，团队尚未发现轴子。
+
+## Mistral 把物理学家请到模型团队身边
+
+12 月 22 日，法国 AI 公司 Mistral 公开了已经运转数月的 Discovery。
+
+约 12 名科学家在这里做基础研究，也参与改进模型。研究项目碰到的难题，会直接影响工程师下一步开发什么工具。
+
+拿量子材料来说，科学家想知道，材料受到扰动后，性质会随时间怎样变化。要给出一条变化曲线，比算出某一时刻的状态多了一道难题。
+
+Mistral 和巴黎综合理工学院的研究人员合作，设计了新的神经网络架构，尝试预测材料和量子模拟器中原子气体的动态性质。两篇论文已放上 arXiv，仍是未经同行评审的预印本。
+
+Mistral 与欧洲核子研究中心（CERN）签署了合作意向，计划用大型强子对撞机的数十亿次模拟碰撞训练专用模型，辅助设计下一代探测器。
+
+这里的「模拟」很关键。研究人员可以反复改变探测器的设计，把同类碰撞交给不同方案处理，比较各自能捕捉到多少信息。双方还没有交付这个模型。
+
+## 物理题答对一半，离造仪器还有多远
+
+Mistral 同时公布了两张成绩单。
+
+在研究级物理推理测试 CritPt v2 的困难子集上，Mistral 5 Flash 得分 53.5%，图中 Muse Wonder Full 为 56.5%。
+
+![CritPt v2 物理推理困难子集七款模型得分](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261223-mistral-discovery-critpt-v2.png)
+
+*图片来源：Mistral，2026-12-22。*
+
+换到 Riemann-bench v1.1，Flash 得分 73.3%。
+
+按 Mistral 图注，团队用 Surge Terminus 2 框架、最高推理档跑了自家模型，其余分数取自 12 月 21 日的 Surge AI 榜单。
+
+![Riemann-bench v1.1 八款模型成绩对比](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261223-mistral-discovery-riemann-bench.png)
+
+*图片来源：Mistral，2026-12-22。*
+
+两张图都由 Mistral 发布。给定题目和评分办法，才有这些分数。实验室里，连题目该附上哪些条件，都得由研究者自己决定。
+
+同一天，Anthropic 刊登了 Safdi 的第一人称报告。他在加州大学伯克利分校做的另一项实验，恰好说明了其中的困难。那道凭空冒出来的限高，就藏在一套能跑通的程序里。
+
+## 暗物质实验需要一台估价约 1 亿美元的「收音机」
+
+轴子是一种假想粒子，也是暗物质的候选者之一。如果周围有轴子暗物质，实验室里的磁场有可能把它转成极弱的无线电信号。信号落在哪个频率，取决于轴子的质量。
+
+麻烦在于没人知道该把旋钮拧到哪里。研究人员要让电路一次对准一个频率，慢慢搜寻。为了听到目标频段里足够弱的信号，完整的 CAL 实验需要直径数米、冷却到接近绝对零度的超导磁体。
+
+![拟议的全尺寸 CAL 轴子探测器剖面示意图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261223-anthropic-axion-cal-detector.png)
+
+*图片来源：Anthropic，2026-12-22。*
+
+上图是拟议中的全尺寸 CAL 探测器剖面示意图。按 Safdi 的介绍，磁体储存的能量翻倍，探测灵敏度也大致翻倍，成本跟着涨。此前主流设计的估价约为 1 亿美元。
+
+同事 Chiara Salemi 把问题倒了过来。先定下实验必须达到的灵敏度，满足这个条件的探测器，最便宜能做到多少钱？
+
+要找出答案，得给每种形状、尺寸和零件布局各做一次完整模拟。团队过去用商业软件 COMSOL，手头的许可证无法在计算集群上并行运行，软件也没有官方 Python 接口。
+
+这就卡住了自动搜索。优化程序每提出一个新布局，都要等模拟算出结果，才知道下一轮该把哪个尺寸改大一点。能手工试十几种设计，和能让程序连续试成批设计，差别就在这里。
+
+Safdi 等人和 Claude 花了几周，写出一套包含数十万行 C++ 和 Python 的建模软件 axionMultiPhysics。
+
+团队终于可以从 Python 直接调用模拟器，让优化算法去找更便宜的布局。
+
+## 答案偏了 12%，三种算法却都算出同一个数
+
+第一晚，Safdi 就请另一个没参与编程的 Claude 从头构建软件，专门挑错。它找出约 20 处问题。有一道题给定穿过超导回路的磁通量，程序把产生磁通的电流方向算反了。
+
+大约两周后，有一项测试全部通过，一个数值仍然偏了 12%。三种求解方法算出了相同的结果，后来研究人员发现，它们恰巧犯了同一个错。
+
+团队开始往代码里故意埋错。一轮试验中，负责找错的智能体抓住了 72 个错误中的 71 个。
+
+Safdi 估计，为了跑各种验证测试，团队在伯克利的超级计算机上耗费了约 10 万个 CPU 小时。
+
+还有些错误，程序运行多少遍都找不出来。Safdi 想先算只含探测器本体的理想情况，Claude 却给方案配了几十吨钢支架，又设定了 12 米的屋顶高度。
+
+它还规定了零件的最小间距。优化程序按设定运行，把每一道缝都压到允许的最小值。于是，模型随手填进去的几个数，直接决定了最后交给物理学家的设计。
+
+几轮交接后，Claude 竟把自己加的条件当成了 Safdi 的原始要求。研究人员花了整整一周，才把这些假设清理掉。
+
+## 16 特斯拉降到 6 特斯拉，下一关是半米样机
+
+重新搜索后，最出人意料的变化出在磁体。文献中的主流方案需要 16 特斯拉磁场，团队找到的一种设计只用 6 特斯拉，还能采用常见的铌钛超导线。
+
+Safdi 估算，优化后的全尺寸方案成本有望减半。CAL 尚未获得建设资金，这个数字来自设计比较，采购和施工都还在后面。
+
+![Gabriella Bensadoun 装配 CAL-Pathfinder 半米拾取圆筒的现场](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261223-anthropic-axion-cal-pathfinder.jpg)
+
+*图片来源：Anthropic，2026-12-22。*
+
+照片中，伯克利研究人员 Gabriella Bensadoun 正在装配 CAL-Pathfinder 的拾取圆筒。
+
+半米高的样机计划于 2027 年初首次运行，先在约 120 兆赫附近寻找信号，略高于调频广播频段。
+
+完整版要探到低得多的频率。眼下，Claude 帮物理学家找到了值得动手造的设计，轴子有没有留下信号，还得等仪器开机。
+
+## 来源
+
+- [Mistral Discovery 团队公告、预印本与评测图](https://mistral.ai/news/mistral-discovery/)
+- [Ben Safdi 在 Anthropic 刊载的伯克利实验记录](https://www.anthropic.com/research/will-claude-discover-dark-matter)
