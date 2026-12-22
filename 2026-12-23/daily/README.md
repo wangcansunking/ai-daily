@@ -16,16 +16,17 @@ cover_style: "magazine-collage"
 
 ## 要点速览
 
+- 美国众议院 331 比 0 通过 AI 芯片出口法案，仍待总统签署，尚未生效。
 - 金融版 ChatGPT 接入 GPT-6.3 Astra，筛公司、查财报能在同一个工作区完成。
 - 中电信 AI 公司引入七家战略投资者，增资金额未披露。
 - REDMI Note 18 系列 1499 元起，Pro Max 电池典型容量达 10080mAh。
-- 星舰首次在同一趟任务中收回两级，复飞还要等下一次发射。
+- 星舰两级均已回收；回收不等于复飞，复飞时间未公布。
 
 ## 海外大厂
 
 ### 331 比 0，芯片出口法案过了众议院
 
-据美联社报道，参议院此前已放行这项法案。按法案规定，美国政府批准特定芯片对华销售时，须通知国会。部分高端芯片出口后，还得能追踪去向。
+据美联社报道，参议院此前已放行这项法案。法案拟要求，美国政府批准特定芯片对华销售时须通知国会，部分高端芯片出口后也拟要求可追踪去向。
 
 截至报道时，法案尚待总统签署。
 
@@ -35,9 +36,9 @@ cover_style: "magazine-collage"
 
 OpenAI 给金融工作区接入 GPT-6.3 Astra，增加公司筛选器，重建金融文档索引。LSEG 提供分析师一致预期，Grata 补上了非上市公司的资料。
 
-### Mistral 把约 12 名科学家招进 Discovery
+### Mistral 公布约 12 人的 Discovery 科研团队
 
-这支团队已经做了几个月基础物理研究。研究人员一边模拟量子材料，一边把计算中碰到的难题交给模型团队，帮助设计下一代开放模型和科研工具。
+团队已运作数月，此次并非重发 Mistral 5。研究人员把模拟量子材料时的计算难题交给模型团队，用于改进开放模型和科研工具。
 
 Mistral 还与欧洲核子研究中心签署合作意向，准备拿数十亿次模拟粒子碰撞训练专用模型。
 
@@ -73,7 +74,7 @@ WhatsApp 接入还在计划中。
 
 *图片来源：中关村在线，2026-12-22。*
 
-人声榜收录 2726 个样本，模型得分 1166 Elo。器乐榜有 2256 个样本，得分 1144 Elo。两项排名区间都在第一到第二名之间，名次还有互换的余地。
+Mureka V9.6 在人声榜以 2,726 个样本获得 1166 Elo，在器乐榜以 2,256 个样本获得 1144 Elo。两项排名区间均为第一到第二名。
 
 ## 硬件科技
 
@@ -117,7 +118,7 @@ Pro Max 厚约 8.52 毫米，重 229 克。三款都能以最高 22.5W 给其他
 
 **马斯克**在北京时间 12 月 22 日 06:58 发帖说，要让人类在多个星球生活，关键突破是火箭能完全重复使用，这也是他坚持把两级都接回来的原因。
 
-据 Space.com 直播报道，星舰第 16 次试飞首次在同一任务中接住超重型助推器和返回的上面级。两级都回到了塔架，接下来才轮到复飞。
+据 Space.com 直播报道，星舰第 16 次试飞首次在同一任务中接住助推器和上面级。两级均已回收；回收不等于复飞，复飞时间未公布。
 
 **Lauren Tan（Poteto）**在北京时间 12 月 23 日 02:10 写道，“talk to @bot anywhere”。
 
@@ -125,8 +126,8 @@ Pro Max 厚约 8.52 毫米，重 229 克。三款都能以最高 22.5W 给其他
 
 ## 🧩 热门 Skill
 
-- Anthropic 更新 [claude-api](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api)，默认模型改为 Claude Opus 5.6，同步 Sonnet 5.6，并补上异步工具、Rust SDK 和 C# Managed Agents 接入示例。
-- Garry Tan 更新 [gstack 的 /retro](https://github.com/garrytan/gstack/tree/aedf1bd580711cb44749fab1b477ae25319d0e73/retro)，提交说明没按 Conventional Commits 格式写，也能识别修复记录，找出反复出错的文件。改动已合入主分支，尚未见正式发版。
+- Anthropic 将既有 Skill [claude-api](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api) 的默认模型改为 Claude Opus 5.6，同步 Sonnet 5.6，补充异步工具、Rust SDK 和 C# Managed Agents 示例。这是配置更新，并非 Claude 模型首发。所属仓库 anthropics/skills 整仓 210,863 星。
+- Garry Tan 更新 [gstack 的 /retro](https://github.com/garrytan/gstack/tree/aedf1bd580711cb44749fab1b477ae25319d0e73/retro)，能从非 Conventional Commits 格式的提交说明中识别修复，定位常出错的文件。已合入主分支，尚未见正式发版。所属仓库 garrytan/gstack 整仓 145,410 星。
 
 ## 📦 GitHub Trending 3 个
 
