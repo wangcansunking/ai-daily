@@ -19,8 +19,10 @@ cover_style: "cinematic-sci-fi"
 ## 要点速览
 
 - GPT-Ada 写代码调用专业 3D 工具，角色、环境和摄影机运动可以分开改。目前仅部分企业和研究机构能通过 Voyager 提前试用。
-- 为了算出升降机身后的气泡如何翻滚，团队在一个冰下城市场景中用了 900 万个网格单元。
+- 为了算出升降机身后的气泡如何翻滚，团队在一个冰下城市场景中用了 900 万个网格单元。900 万是单场景计算规模，不代表通用质量或效率。
+- 《CRITTERZ》依据电影素材重建角色和场景，另做可交互动作与关卡；《Bite Size Town》是独立原创原型。
 - OpenAI 还披露了团队两周制作两款游戏原型的经历。这些精选案例没有给出行业通用的工时降幅。
+- 本文据 OpenAI 官方演示拆解，未在本机试跑 GPT-Ada 或复现工作流。
 
 ## 一条红围巾，得在恰好的时候挂上羊角
 
@@ -90,9 +92,11 @@ OpenAI 与 Native Foreign、Amersia 合作，用电影片段和概念图重建�
 
 ## 从一只订书机开始，最后一口咬掉房子
 
-阁楼属于另一个原创原型《Bite Size Town》。OpenAI 小团队用虚幻引擎制作了这款游戏。玩家起初是一只订书机，只能啃掉木苹果的一角，长大后连整栋房子都能咬住。
+在《CRITTERZ》中，团队借助 GPT-Ada 依据电影素材重建角色和场景，另做可交互动作与关卡；《Bite Size Town》则是 OpenAI 小团队用虚幻引擎制作的独立原创原型。
 
-![GPT-Ada 制作的 Bite Size Town 原型中的阁楼场景](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261224-ada-game-attic.jpg)
+下图是《Bite Size Town》里的阁楼。玩家起初是一只订书机，只能啃掉木苹果的一角，长大后连整栋房子都能咬住。
+
+![OpenAI 团队的《Bite Size Town》游戏原型阁楼场景](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261224-ada-game-attic.jpg)
 
 *图片来源：OpenAI 游戏开发专题，2026-12-21。*
 
@@ -100,7 +104,7 @@ OpenAI 与 Native Foreign、Amersia 合作，用电影片段和概念图重建�
 
 OpenAI 称，团队试了数十个原型才选中这个玩法。两周做出两款游戏是团队报告的项目周期，涵盖了人的选题、取舍和反复试玩，无法据此算出模型独立完成一款游戏的速度。
 
-目前 Voyager 仍只向部分企业和研究机构开放。公众可以下载游戏研究预览版，却不能因此获得同样的模型和配套工具。工作室还要把生成的资产接进自己的制作软件，处理后续修改和渲染。
+本文据 OpenAI 官方演示拆解，未在本机试跑 GPT-Ada 或复现工作流。目前 Voyager 仍只向部分企业和研究机构开放。公众可以下载游戏研究预览版，却不能因此获得同样的模型和配套工具。工作室还要把生成的资产接进自己的制作软件，处理后续修改和渲染。
 
 对等着下一轮修改意见的美术师来说，换掉围巾上的花纹时，最想留下的或许正是它勾住羊角的那一瞬间。
 
