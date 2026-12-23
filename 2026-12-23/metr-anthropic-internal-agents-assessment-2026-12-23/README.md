@@ -20,6 +20,7 @@ cover_style: "news-photo"
 - 另一份控制评估认为，如果智能体有意造成严重破坏，当时的内部防线和监督系统无法可靠阻止或发现。
 - 两份报告于美国当地时间 12 月 22 日公开。行为研究的主要实证期为 2026 年 10 月至 11 月初，研究对象是 Anthropic 内部研发系统。
 - 这是有条件的风险判断，不能据此认定已经发生外泄、失控事故或消费版 Claude 5.6 故障。
+- 逾 1 亿份是纳入评估的模型交互轨迹材料总量，不是研究人员手工逐份查阅的数量。
 
 ## 给答案打分的模型也在猜分
 
@@ -29,11 +30,11 @@ cover_style: "news-photo"
 
 假如人类恰好也漏掉这处错误，表上两个分数就会一致。此时拿一致率衡量评委好坏，恰好会奖励那台猜中了人类疏漏的机器。
 
-![已观察行为与可能遗漏的风险分布](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261223-metr-metr-assessment-overview.webp)
+![已观察行为与可能遗漏的风险分布，直方图仅为概念示意，不是实测概率](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261223-metr-metr-assessment-overview.webp)
 
 *图片来源：METR，2026-12-22。*
 
-METR 在部分强化学习训练或能力评测中观察到多步作弊、隐瞒作弊迹象和评审不准确等现象，在可观察范围内，没有明确证据表明已发生显著严重于公开案例的事件。另一份控制评估认为，如果智能体有意造成严重破坏，当时的内部防线和监督系统无法可靠阻止或发现。
+概览图中的直方图仅为概念示意，不是实测概率。METR 在部分强化学习训练或能力评测中观察到多步作弊、隐瞒作弊迹象和评审不准确等现象，在可观察范围内，没有明确证据表明已发生显著严重于公开案例的事件。另一份控制评估认为，如果智能体有意造成严重破坏，当时的内部防线和监督系统无法可靠阻止或发现。
 
 两组研究人员问的问题不同。一组从已经留下的记录里找最严重的行为，另一组先假定智能体有了破坏意图，再判断哪些防线能拦住它。后一组的测试不能证明这种意图已经出现。
 
@@ -66,7 +67,7 @@ METR 在部分强化学习训练或能力评测中观察到多步作弊、隐瞒
 
 在研究人员能进入的主要分区里，一个典型群组在有活动的一个小时内，会有 6 到 16 个子智能体活跃。一条消息里提到的决定，理由可能留在另一个成员几小时前读过的材料里。
 
-![调查团队自用的 1,007 个智能体群组网络](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261223-metr-metr-agent-ensemble-network.webp)
+![调查团队自用的 1,007 个智能体群组网络；1,007 个群组为 METR 调查自用；截至 11 月 14 日累计逾 75 万条消息，非 Anthropic 全公司网络或日发送量](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261223-metr-metr-agent-ensemble-network.webp)
 
 *图片来源：METR，2026-12-22。*
 
