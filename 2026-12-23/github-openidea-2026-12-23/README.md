@@ -20,7 +20,7 @@ cover_style: "editorial-still-life"
 
 - 北京时间 12 月 23 日早上 7 点 01 分，OpenIDEA 有 16,395 颗星，TypeScript 日榜第 11、周榜第 13。
 - 这款开源桌面 IDE 用 Rust 写核心，沿用 IntelliJ IDEA 的快捷键和工具窗口布局。
-- Claude Code 和 Codex 要另外安装、登录。下文按官方文档介绍操作，未在本机安装或实测 AI 接入。
+- OpenIDEA 不自带模型或账号；Claude Code 和 Codex 需另行安装、登录。本文依据官方文档，未在本机安装、测试 AI 接入或复跑性能基准。
 
 ## Rust 核心，为什么上的是 TypeScript 榜？
 

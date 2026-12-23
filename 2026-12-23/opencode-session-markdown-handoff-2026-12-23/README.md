@@ -52,7 +52,7 @@ OpenCode v2.6.7 让你能把整段会话存成 Markdown，还能在桌面端点�
 
 习惯键盘操作的话，调出命令面板，搜索完整的 `Export session as Markdown`。
 
-注意命令名末尾的 Markdown，少了它，保存下来的就是 JSON。
+在命令面板选 `Export session as Markdown` 才会导出 `.md`；已有的 `Export session` 导出 JSON。
 
 | 操作入口 | 得到的文件 |
 | --- | --- |
