@@ -1,18 +1,18 @@
 ---
-title: "/design-html 连改 2 处，旧稿保住了"
+title: "/design-html 修完再查，主线修复旧稿覆盖"
 date: "2026-12-24"
 weekday: "星期四"
 slug: "skill-gstack-design-html-2026-12-24"
 category: "skill-daily"
-description: "从落地页首屏到三档预览，拆解 Garry Tan 的单页定稿工具，以及同日再做一版时旧稿消失的原因。"
+description: "拆解 gstack 的单页定稿流程，以及复查和防覆盖分别落在哪个版本。"
 cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261224-designhtml.png"
 batch: "evening"
 cover_style: "data-viz"
 ---
 
-# /design-html 连改 2 处，旧稿保住了
+# /design-html 修完再查，主线修复旧稿覆盖
 
-上午给落地页定了稿，下午想再做一版对照，结果上午那份 HTML 没了。12 月 24 日，Garry Tan 的 gstack 修了这个问题，还给 AI 加了条规矩，修完页面得再查一遍。
+同一天再做一份同名落地页，旧流程可能覆盖先前的 HTML。12 月 24 日，gstack 主线修复这一问题；当天的正式版则已把设计检查改为修后复查。
 
 ## 要点速览
 
@@ -46,7 +46,7 @@ cover_style: "data-viz"
 
 ## 先选好首屏，再让它写代码
 
-3 月 30 日，Garry Tan 提交的这项技能合入 gstack。技能原文写得很直白，“One page per invocation”。首页和定价页要分两次做，别指望一句话就拿到整站。
+2026 年 3 月 30 日，Garry Tan 的 #653 为 gstack 新增 /design-html。技能原文写得很直白，“One page per invocation”。首页和定价页要分两次做，别指望一句话就拿到整站。
 
 Claude Code 用户先装 Git 和 Bun，Windows 还要 Node.js。已有 gstack 可跳过第一步。
 
@@ -68,7 +68,7 @@ git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.cl
 
 这是 GitHub 上的 SKILL.md，非生成效果图。文件开头的 version: 1.0.0 只描述这项技能。整仓另有版本号。
 
-| 北京时间 | 变动 | 影响 |
+| 12 月 24 日（北京时间） | 变动 | 影响 |
 | --- | --- | --- |
 | 00:52 | #5801 合入 | 修完再查 |
 | 02:58 | v1.114.0.0 发布 | 含 #5801，未含 #5838 |
@@ -104,9 +104,9 @@ git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.cl
 
 这次的 #5801 给设计检查加了一条硬规矩，“With one still open, never report DONE.” 只要还有一项悬着，助手就不能说做完了。
 
-![GitHub 上维护者列出重跑检查的条件与测试范围](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261224-designhtml-github-pr-design-review.png)
+![GitHub PR #5801 的复查条件和测试说明，非运行效果图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261224-designhtml-github-pr-design-review.png)
 
-*图片来源：garrytan/gstack PR #5801，2026-12-24。*
+*图片来源：garrytan/gstack PR #5801，2026-12-23。*
 
 检测到 Impeccable 已就绪，助手才会用它扫描，优先修正需要处理的提示。即使没装这个工具，后面的设计规范检查也照跑。修完都得重跑。
 
