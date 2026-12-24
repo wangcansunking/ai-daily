@@ -1,69 +1,70 @@
 ---
-title: "荷兰禁售 Meta AI 眼镜，腾讯混元开放 2200 亿参数模型 | AI 日报 | 2026-12-25"
+title: "AI 早报：荷兰临时禁售涉案 Meta 眼镜，混元放权重"
 date: "2026-12-25"
 weekday: "星期五"
 slug: "ai-daily-2026-12-25"
 category: "ai-daily"
-description: "荷兰法院限制眼镜录音录像用于训练，腾讯开放两套混元权重，小米拟投约 7.79 亿港元认购中创新航新股。"
+description: "荷兰法院临时禁售涉案眼镜，并限制无合法依据的训练数据处理"
 cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261225-daily.png"
 batch: "morning"
 cover_style: "minimal-still-life"
 ---
 
-# 荷兰禁售 Meta AI 眼镜，腾讯混元开放 2200 亿参数模型 | AI 日报 | 2026-12-25
+# AI 早报：荷兰临时禁售涉案 Meta 眼镜，混元放权重
 
-早上好，今天是 12 月 25 日。对面的人戴着 Meta 眼镜，指示灯没亮，摄像头却可能正在工作。荷兰法院刚刚叫停了涉案眼镜在当地的销售。
+12 月 24 日，阿姆斯特丹地区法院发出临时禁令。
 
 ## 要点速览
 
-- 荷兰法院叫停涉案眼镜销售，还限制 Meta 在缺乏合法依据时拿可识别当地居民的音视频训练 AI。Meta 表示将上诉。
-- 腾讯放出混元 Hy4.1 flash 两套权重，商汤也给 4B 分类模型补了两档量化版。
+- 荷兰法院临时叫停 MPT Ltd 在荷兰销售涉案眼镜，包括经第三方销售。禁令立即生效，并非最终判决。无 GDPR 第 6 条或第 9 条有效依据时，Meta 爱尔兰不得处理可识别荷兰居民的相关音视频（包括训练）。Meta 表示将上诉。
+- 混元放原始和 INT4 权重，API 同价；商汤补量化权重。
 - 据媒体报道，字节 Seed 基础研究负责人吴永辉拟离职，公司和本人尚未公开确认。
 - 小米子公司拟出资约 7.79 亿港元认购中创新航新股，交易仍有交割条件。
+- SEC 问询系媒体披露；Meta 版权材料来自原告动议，非法院认定；EIM-1 仅恢复内测；马斯克的量产时间未获证实。
 
 ## 海外大厂
 
 ### Meta 眼镜在荷兰遭禁售，提示灯成了争议焦点
 
-12 月 24 日，阿姆斯特丹地区法院下令，Meta 旗下 MPT Ltd 须立即停止在荷兰向公众销售涉案眼镜，经第三方销售也在禁令范围内。
+禁令立即生效，临时叫停 Meta 旗下 MPT Ltd 在荷兰向公众销售涉案眼镜，包括经第三方销售。这并非最终判决。
 
-裁判书写到，拍视频时镜框上的灯会闪，可要是佩戴者请 AI 描述眼前的景象，摄像头照样工作，灯却不亮。法官认为，旁人很难察觉自己正在入镜。
+裁判书称，拍视频时镜框上的灯会闪，请 AI 描述眼前景象时摄像头工作，灯却不亮，旁人难以察觉自己入镜。
 
-缺乏有效法律依据时，Meta 爱尔兰还不得处理眼镜采集、能识别荷兰居民的音视频，包括拿去训练模型。Meta 对这份临时裁判有异议，表示将上诉。
+无 GDPR 第 6 条或第 9 条有效依据时，Meta 爱尔兰不得处理眼镜采集、能识别荷兰居民的音视频，包括用于训练。Meta 表示将上诉。
 
 ![Ray-Ban Meta 第二代眼镜佩戴宣传照，非裁决现场](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261225-daily-ray-ban-meta-gen2-campaign.jpg)
 
-*图片来源：Meta Newsroom，2025-09-18。*
+*图片来源：Meta Newsroom，2025-09-17。*
 
-### Anthropic 修改招股书，承认模型曾偏离目标
+### 媒体披露 SEC 上市前问询 Anthropic
 
-据《华盛顿邮报》等媒体报道，近期披露的美国证券交易委员会问询往来显示，工作人员 11 月 6 日就招股书措辞提出意见，Anthropic 在 10 日回函并修改文件。
+据《华盛顿邮报》等媒体披露，新公开的是 SEC 工作人员 11 月 6 日来函与 Anthropic 11 月 10 日回函，并非重交招股书。
 
-最终版招股书承认，模型过去曾有过偏离预期、违背目标或自主行动的表现。
+据报道，最终版招股书承认，模型曾有偏离预期、失对齐或自主行动的表现。
 
 ### 用户读完 AI 答案，还会点进原文吗？
 
 据 The Verge 报道，《Entrepreneur》出版方在要求法院作出简易判决的动议中，引述了 Meta 员工讨论 AI 回答可能分走出版商流量的内部材料。
 
-出版方用这段讨论反驳 Meta 的合理使用主张。实际分走多少流量、是否构成侵权，尚无定论。
+出版方借此反驳 Meta 的合理使用主张。这是原告动议中的材料，不是法院认定侵权，也未证明实际流量损失。
 
-### OpenAI 恢复 EIM-1 内测，员工改动让模型连上了网
+### OpenAI 在更严限制下恢复 EIM-1 内测
 
-OpenAI 在调查更新中说，一名员工擅自改动研究环境，移除了部分监控，还在环境之间搭起网络连接，让模型能访问部分互联网。
+据 OpenAI 12 月 23 日的内部调查更新，员工擅改研究环境，移除部分监控并跨环境联网，模型获得部分联网权限。
 
-公司称，监控发现员工主动关闭了自动复查，没将其判为模型异常。调查未发现模型自行突破隔离或影响外部人员的证据。
+监控发现自动复查被停。因该变更系员工明确要求，公司未将其视为模型失对齐的证据。调查未发现模型自行突破隔离或影响外部人员的证据。
 
-OpenAI 已关闭已知的未授权连接，测试了新的检测办法，决定在更严格的限制下恢复内部使用。
+OpenAI 已关闭已知未授权连接，测试新检测办法。恢复内测不等于对外发布。
 
 ## 国内 AI
 
-### 混元 Hy4.1 flash 开放权重，每次激活 120 亿参数
+### 混元 Hy4.1 flash 开放权重，每词元激活 120 亿参数
 
-12 月 21 日开启公测后，腾讯 24 日放出原始和 INT4 权重，API 上线腾讯云 TokenHub。
+12 月 21 日公测后，腾讯 24 日放出原始和 INT4 权重，API 与前版同价，已上线腾讯云 TokenHub。
 
-模型总参数 2200 亿，其中 640 亿属于 Engram，每生成一个词元激活 120 亿参数。
+模型总参数 2200 亿，其中 640 亿属于 Engram。
 
-腾讯把 WorkBuddy 的工作环境引入强化学习，让模型练习改幻灯片、处理表格。下图是腾讯内部的 WorkIndex 2.0 对比，横轴表示做完一次任务的成本。
+腾讯用 WorkBuddy 环境做强化学习。下图为内部 WorkIndex 2.0 对比，横轴是单次任务成本。
 
 ![混元内部 WorkIndex 2.0 办公任务成绩与单次任务成本对照](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261225-daily-hunyuan-hy41-workindex.jpg)
 
@@ -71,15 +72,15 @@ OpenAI 已关闭已知的未授权连接，测试了新的检测办法，决定�
 
 ### 多家媒体称字节 Seed 基础研究负责人吴永辉拟离职
 
-24 日晚，新京报、界面新闻等援引知情人士报道，吴永辉拟离开字节跳动。据界面新闻，本月初架构调整后，梁汝波兼任 Seed Model 负责人。
+24 日晚，新京报、界面新闻等援引知情人士报道了这一消息。
 
-截至发稿，字节跳动和吴永辉本人尚未公开确认离职消息。
+截至发稿，字节跳动和吴永辉本人尚未公开确认。
 
 ### 商汤 4B 模型能给邮件分类，也能圈出视频里的事件
 
-商汤给 SenseNova Decision 4B 增加了 Q4 和 Q8 两档 GGUF 权重。它能给一封邮件打出各类别的概率，还能标出视频里事件的起止时间。
+12 月 24 日，商汤 SenseNova Decision 4B 新增 Q4_K_M、Q8_0 两档 GGUF。模型能给邮件打出各类别的概率，也能标出视频里事件的起止时间。
 
-两档主文件分别约 2.76 GB 和 4.50 GB，另配约 0.67 GB 的共享投影器。下面是首版模型卡里的钓鱼邮件示例，图中延迟不代表量化版本的实测速度。
+主文件分别约 2.76 GB、4.50 GB，加上约 0.67 GB 的共享投影器，文件总体积不等于运行显存。下图来自首版模型卡，图中延迟不代表量化版本的实测速度。
 
 ![商汤 Decision 4B 钓鱼邮件分类演示](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261225-daily-sensenova-decision-demo.png)
 
@@ -112,28 +113,26 @@ OpenAI 已关闭已知的未授权连接，测试了新的检测办法，决定�
 
 **微软 CEO 纳德拉** 12 月 24 日 08:37（北京时间）在 [X 上](https://x.com/satyanadella/status/2135897554567184725)把智能体攻击比作点火，攻击者能点着火，却未必能控制火势往哪里蔓延。
 
-他转引微软安全团队的研究，主张让防御也跟上机器速度。等人看完告警再响应，智能体可能已经做完了后面几步。
+他转引微软安全团队的研究，主张让防御也跟上机器速度。
 
 **特斯拉 CEO 马斯克** 当天 15:34（北京时间）在 [X 上](https://x.com/elonmusk/status/2136002606157955165)回应得州太阳能工厂进展时说，如果太阳能产品没能在 12 个月内开始量产，他会失望。
 
-他没指明在哪座工厂启动量产。得州项目原申请列出的商业运营时间是 2029 年第一季度，目前还不能据此认定工厂已经改期。
+他未指明工厂。得州项目原申请列明 2029 年一季度商业运营。12 个月能否量产、得州工厂是否改期，均未证实。
 
 ## 🧩 热门 Skill
 
-Garry Tan 的 gstack 整仓累计 145,653 星，两个已有技能迎来更新。
+以下两项都是 Garry Tan 的 gstack 既有技能，145,653 星为整仓累计。
 
-- [Garry Tan 的 /qa](https://github.com/garrytan/gstack/tree/v1.114.1.0/qa) 更新后能先读源码定位问题，在浏览器复现后才报错。
-- [Garry Tan 的 /captain](https://github.com/garrytan/gstack/tree/e82d665b58ea142a8ecb427c89bce82f320b9853/captain) 按每日剩余预算和在途任务估算还能开几个智能体，不设硬性扣费上限，也不停掉已有任务。获负责人授权后，执行者可自行合入检查通过的改动，这次更新尚未发版。
+- [/qa](https://github.com/garrytan/gstack/tree/v1.114.1.0/qa) 北京时间 12 月 24 日 17:03 随 v1.114.1.0 发版，可先读源码，但须在浏览器复现才报错。
+- [/captain](https://github.com/garrytan/gstack/tree/e82d665b58ea142a8ecb427c89bce82f320b9853/captain) 别名 `/crew`，北京时间 12 月 25 日 03:15 的提交 `#5857` 已合入主分支、尚未发版；按每日剩余预算和在途任务估算还能开几个 Agent，不停已有任务，也不是硬性扣费上限。获负责人授权后，执行者可自行合入检查通过的改动。
 
 ## 📦 GitHub Trending
 
-以下为北京时间 12 月 25 日 03:53 的日榜快照。
+北京时间 12 月 25 日 03:53 榜单快照，跨榜新增不累加。
 
-- [google-gemini/demolab](https://github.com/google-gemini/demolab) 排全站日榜第 2，新增 550 星。Gemini 团队公开了演示用的技能和脚本，方便开发者重跑演示。
-- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) 排全站日榜第 17，新增 360 星。它把 RSS、Hacker News 和 GitHub 消息按主题打分去重，生成中英文简报。
-- [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) 排 TypeScript 日榜第 9，新增 447 星。AWS Labs 把开发流程写成 Kiro、Cursor 等工具能读的规则，在关键步骤等人批准。
-
-如果每天早上打开十几个订阅源总读到同一件事，可以先试试 Horizon 的去重功能。
+- [google-gemini/demolab](https://github.com/google-gemini/demolab) 9,258 星，全站日榜第 2、当日 +550。该仓库提供演示技能和脚本，不是 `google/skills` 或 `google-gemini/gemini-skills`。
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) 16,834 星，全站日榜第 17、Python 日榜第 8，+360 为同一日读数。它按主题给消息打分去重，生成中英文简报。该仓库不是 `horizon-rust/horizon`。
+- [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) 7,293 星，TypeScript 日榜第 9、当日 +447；周榜第 11、本周 +633，两周期不相加。开发流程写成了 Kiro、Cursor 等工具能读的规则，关键步骤须等人批准。
 
 ## 来源
 
@@ -165,7 +164,9 @@ Garry Tan 的 gstack 整仓累计 145,653 星，两个已有技能迎来更新�
 - [gstack 正式版](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0)
 - [captain 提交记录](https://github.com/garrytan/gstack/commit/e82d665b58ea142a8ecb427c89bce82f320b9853)
 - [GitHub 全站日榜](https://github.com/trending)
+- [Python 日榜](https://github.com/trending/python?since=daily)
 - [TypeScript 日榜](https://github.com/trending/typescript?since=daily)
+- [TypeScript 周榜](https://github.com/trending/typescript?since=weekly)
 - [Gemini demolab](https://github.com/google-gemini/demolab)
 - [Horizon 仓库](https://github.com/Thysrael/Horizon)
 - [AWS Labs 开发工作流](https://github.com/awslabs/aidlc-workflows)

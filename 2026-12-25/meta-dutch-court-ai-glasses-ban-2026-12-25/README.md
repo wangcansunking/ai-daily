@@ -1,5 +1,5 @@
 ---
-title: "荷兰禁售 Meta AI 眼镜，训练数据也受限"
+title: "荷兰法院临时禁售涉案 Meta AI 眼镜"
 date: "2026-12-25"
 weekday: "星期五"
 slug: "meta-dutch-court-ai-glasses-ban-2026-12-25"
@@ -10,17 +10,17 @@ batch: "morning"
 cover_style: "magazine-collage"
 ---
 
-# 荷兰禁售 Meta AI 眼镜，训练数据也受限
+# 荷兰法院临时禁售涉案 Meta AI 眼镜
 
 同一副眼镜，对着你拍视频，镜框上的灯会闪。戴眼镜的人如果换个问法，让 AI 描述一下眼前的情景，摄像头也会工作，那盏灯却不亮。
 
-阿姆斯特丹地区法院把这处差别写进了裁判书。12 月 24 日，法官下令，Meta 须立即停止在荷兰向公众销售涉案眼镜。
+阿姆斯特丹地区法院把这处差别写进了裁判书。12 月 24 日（荷兰当地时间），法院下令立即停止在荷兰向公众销售涉案眼镜。这是临时裁判，非最终判决。
 
 ## 要点速览
 
-- 禁售令覆盖指定 Meta 公司通过第三方供货销售的情形，地域限于荷兰。Meta 表示将上诉。
-- 缺少有效法律依据时，Meta 爱尔兰不得处理眼镜采集、可识别荷兰居民的音视频，训练 AI 也在其中。
-- 12601 号临时裁判规定，明年 1 月 18 日起，违反两组义务各有每日 10 万欧元的不履行罚金，每组上限 1000 万欧元。
+- 12 月 24 日（荷兰当地时间），法院作出临时裁判，非最终判决。禁售令仅限荷兰，覆盖指定 Meta 公司经第三方销售涉案眼镜的情形。Meta 表示将上诉，结果未定。
+- 对眼镜采集、可识别荷兰居民的音视频，按适用情形缺乏 GDPR 第 6 条或第 9 条有效依据时，Meta 爱尔兰不得处理或进一步处理，包括用于训练。裁判未确认素材已用于训练或已被删除。
+- 2027 年 1 月 18 日起仍未履行才可能产生按日罚金。12601 号案两组义务各每日 10 万欧元、各上限 1,000 万欧元，未见已产生罚金的证据。
 
 ## 一盏灯，三种反应
 
@@ -32,9 +32,9 @@ cover_style: "magazine-collage"
 
 ![Ray-Ban Meta 第二代眼镜佩戴宣传照，非裁决现场](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261225-meta-ray-ban-meta-gen2-campaign.jpg)
 
-*图片来源：Meta Newsroom，2025-09-18。*
+*图片来源：Meta Newsroom，2025-09-17。*
 
-图中是 Meta 为 Ray-Ban Meta 第二代拍的宣传照。裁判另附了涉案产品清单，不能凭一张照片判断哪些型号受限。
+12601 号公开裁判正文指向原告提交的第 16 号产品清单；本次未见该清单附件，不能凭这张宣传照确定完整的涉案型号。
 
 想象一下，你在咖啡馆和人面对面坐着。即便你认出了这副眼镜，也知道灯在哪儿，低头端杯子的工夫就可能错过一次闪光。要是对方在问助手，抬头盯着灯也没用。
 
@@ -68,7 +68,7 @@ cover_style: "magazine-collage"
 
 ![Ray-Ban Meta 第二代眼镜充电盒宣传照](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261225-meta-ray-ban-meta-gen2-case.jpg)
 
-*图片来源：Meta Newsroom，2025-09-18。*
+*图片来源：Meta Newsroom，2025-09-17。*
 
 图中是 Meta 展示的眼镜充电盒。即使眼镜收回盒里，已经导到手机上的照片仍可能继续流转。用户可以把合影发到 Instagram 或 Facebook，画面里可能还有邻桌的一家人。
 
@@ -80,9 +80,9 @@ cover_style: "magazine-collage"
 
 所以 12601 号裁判第 5.4 节特意把训练 AI 模型列入限制。
 
-只要素材能指向居住在荷兰的自然人，Meta Platforms Ireland Limited 就需要有相应的合法依据。
+上述音视频只要能识别居住在荷兰的自然人，Meta Platforms Ireland Limited（Meta 爱尔兰）就得遵守欧盟《通用数据保护条例》（GDPR）的相关规定。
 
-依据来自欧盟《通用数据保护条例》第 6 条或第 9 条。缺少有效依据时，处理和进一步处理都得停。法院没有认定所有录像都已用于训练，也没有宣布相关素材已经删除。
+按适用情形缺乏 GDPR 第 6 条或第 9 条有效依据时，Meta 爱尔兰不得处理或进一步处理上述音视频，包括用于训练。裁判未确认素材已用于训练或已被删除。
 
 ## 两份裁判，三个时间点
 
@@ -90,21 +90,21 @@ cover_style: "magazine-collage"
 | --- | --- |
 | 2026 年 12 月 24 日 | 禁售和附条件的数据处理禁令立即生效 |
 | 2027 年 1 月 17 日前（含当天） | 两家公司分别书面说明履行情况和具体做法 |
-| 2027 年 1 月 18 日起 | 仍未履行相应义务才开始计算罚金 |
+| 2027 年 1 月 18 日起 | 仍未履行相应义务才可能产生按日罚金 |
 
-消费者协会拿到的 12602 号裁判另有安排。数据处理禁令从裁判两周后生效，明确包括面部特征。Meta 爱尔兰还得拿出底层技术文档或产品截图等材料来说明做了哪些改动。
+12602 号案的数据处理命令在裁判作出两周后生效，明确涵盖面部特征。Meta 爱尔兰最迟须于 2027 年 1 月 17 日向消费者协会提交书面确认及底层技术文档或产品截图等佐证。1 月 18 日起仍未履行，才可能产生该案自己的按日罚金。
 
-两周的期限只写在后一个案件里，不能拿来推迟前一案的即时禁令。1000 万欧元是前案每组义务的罚金上限，法院并未当场开出这个金额的罚单。
+两周的期限不能推迟 12601 号案的即时禁令。该案两组义务的罚金各为每日 10 万欧元，各以 1,000 万欧元为上限。未见已产生罚金的证据。
 
-据半岛电视台报道，Meta 认为法院误解了产品的运作方式和已有的隐私保护措施，表示会提起上诉。接下来公司会改动哪些功能，尚无定论。
+据半岛电视台报道，Meta 认为法院误解了产品的运作方式和已有的隐私保护措施。Meta 表示将上诉，结果未定。接下来公司会改动哪些功能，尚无定论。
 
 对坐在镜头对面的人来说，最直接的困扰依然是那盏灯熄着的时候，自己有没有出现在 AI 的视野里。
 
 ## 来源
 
 - [阿姆斯特丹地区法院公告](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden)
-- [12601 号临时裁判全文](https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2026:12601)
-- [12602 号消费者协会案裁判全文](https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2026:12602)
+- [12601 号公开裁判正文](https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2026:12601)
+- [12602 号公开裁判正文](https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2026:12602)
 - [半岛电视台引述 Meta 回应](https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears)
 - [TechCrunch 荷兰禁令报道](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
 - [Meta 官方产品页](https://about.fb.com/news/2025/09/ray-ban-meta-gen-2-better-battery-life-video-capture/)
