@@ -1,5 +1,5 @@
 ---
-title: "腾讯云一天建超千万沙箱，美国拟管云端算力 | AI 日报 | 2026-12-26"
+title: "AI 早报：腾讯云单日建超千万沙箱，美国拟管云端算力"
 date: "2026-12-26"
 weekday: "星期六"
 slug: "ai-daily-2026-12-26"
@@ -10,16 +10,16 @@ batch: "morning"
 cover_style: "conceptual-3d"
 ---
 
-# 腾讯云一天建超千万沙箱，美国拟管云端算力 | AI 日报 | 2026-12-26
+# AI 早报：腾讯云单日建超千万沙箱，美国拟管云端算力
 
-MiniMax 训练模型，最多一天要创建上千万个沙箱。美国国会送交总统的芯片法案，也把远程租算力写进了许可条款。
+腾讯云称，MiniMax 后训练曾单日创建超千万个沙箱。美国国会送签的芯片法案拟管远程租用算力。
 
 ## 要点速览
 
-- 特朗普重申会签芯片出口法案，截至发稿未核实签署。云端访问的算力门槛仍待确定。
+- 特朗普重申会签芯片出口法案，截至发稿未核实签署。云端访问的对象与合计算力门槛都要匹配，尚非已实施的通用禁令。
 - Cerebras 投资者质疑设备寿命，相关指控尚无法院认定。
-- 腾讯云披露的是单日创建量，启动和吞吐数据来自厂商，未获 MiniMax 独立复核。
-- 海目星称约 11 分钟可检完一片 4 英寸晶圆，数字按面积折算。马斯克对 2027 年的判断仍是个人预测。
+- 单日峰值超千万是创建次数，不是同时在线；性能为腾讯云披露，未见 MiniMax 独立复核。
+- 海目星按面积折算，4 英寸晶圆全检约需 11 分钟。马斯克对 2027 年的判断仍是个人预测。
 
 ## 海外大厂
 
@@ -29,13 +29,13 @@ MiniMax 训练模型，最多一天要创建上千万个沙箱。美国国会送
 
 送签稿 S.6088 按芯片和收货方分档，未要求英伟达全线停售。截至发稿未核实签署。
 
-如果成法，商务部须在 60 天内出台最终规则，为特定用户通过互联网或云服务远程访问芯片划定合计算力门槛。
+若成法，商务部须在 60 天内公布最终规则，划定经互联网或云服务远程访问芯片的合计算力门槛。对象与合计算力门槛都要匹配，尚非已实施的通用禁令。
 
 ### Cerebras 一块晶圆能用几年？
 
 OpenAI 推理算力供应商 Cerebras 遭投资者起诉。诉状于美国当地时间 12 月 22 日提交，25 日律所发布公告，Tom’s Hardware 跟进报道。
 
-原告质疑设备按 3 至 5 年折旧的依据。诉状援引做空机构估计，晶圆级芯片寿命可能只有 1.5 至 2.5 年。该说法尚无法院认定，也未核实双方合作有变。
+原告质疑设备按 3 至 5 年折旧的依据。晶圆级芯片寿命可能仅 1.5 至 2.5 年，系诉状转引 10 月做空报告的估计，非独立实测。该说法尚无法院认定，未核实双方合作有变。
 
 ![Cerebras 晶圆产品照，非寿命检测图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261226-daily-cerebras-wafer-toms-hardware.jpg)
 
@@ -55,13 +55,13 @@ Facebook 自己却对多款外部 AI 爬虫关闭了大部分路径。单站日�
 
 ## 国内 AI
 
-### MiniMax 一天创建上千万个沙箱
+### 腾讯云称 MiniMax 后训练单日创建超千万沙箱
 
-按腾讯云举的例子，2,000 道题，每题同时试 32 种解法，一轮就得备好 6.4 万个独立环境。
+腾讯云举例，2,000 道题各同时试 32 种解法，一轮需 6.4 万个独立环境。
 
-双方打磨了超过 20 项沙箱功能。模型跑到一半就能存下快照，从这里分头试不同解法，省下重复安装软件的时间。
+双方打磨了超 20 项沙箱功能。模型可中途保存快照，从快照分头试不同解法，省去重复安装软件的时间。
 
-腾讯云称，Agent Runtime 启动约需 60 毫秒。下面是它披露的每分钟创建量，未获 MiniMax 独立复核。单日峰值超千万统计的是创建次数，并非同时在线数。
+腾讯云称，Agent Runtime 启动约需 60 毫秒。该数据与下表创建量均未见 MiniMax 独立复核。
 
 | 镜像组合 | 每分钟可创建沙箱 |
 | --- | --- |
@@ -70,9 +70,9 @@ Facebook 自己却对多款外部 AI 爬虫关闭了大部分路径。单站日�
 
 ### 大晓展示零售和洗衣机器人
 
-据中国青年报报道，大晓机器人在上海展示了晓满、晓新和晓途，分别面向即时零售、酒店洗衣和开放环境自主作业。
+大晓机器人在上海展示晓满、晓新和晓途，分别面向即时零售、酒店洗衣和开放环境自主作业。以上据中国青年报记者王烨捷现场报道，未见厂商完整公告。
 
-通用模型负责拆解任务、安排工具，开悟世界模型 Kairos 3.2 预测动作会带来怎样的变化，再由设备执行。现场展示还不能说明量产规模。
+通用模型拆解任务、安排工具，开悟世界模型 Kairos 3.2 预测动作结果，再由设备执行。现场展示不能说明量产规模。
 
 ![大晓机器人 Daxiao 机械臂取放演示现场](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261226-daily-daxiao-robot-launch.jpg)
 
@@ -80,7 +80,7 @@ Facebook 自己却对多款外部 AI 爬虫关闭了大部分路径。单站日�
 
 ### 腾讯开放 DeepSeek 草稿权重
 
-腾讯开放了适配 DeepSeek V4.1 Flash 1214 的 DSpine2 草稿权重。小模型先往后写几个词元，主模型一次检查一批，采纳得越多，下一轮就能从更远处接着写。
+腾讯开放了适配 DeepSeek V4.1 Flash 1214 的 DSpine2 草稿权重。小模型先写几个词元，主模型批量检查，采纳越多，下一轮起点越靠后。
 
 腾讯用 SpecDiag 测试，每步给 5 个候选，DSpark 加权平均接受长度为 3.44，DSpine2 为 3.88。给 8 个时后者达 4.42。接受长度不等于加速倍数。
 
@@ -92,23 +92,23 @@ Facebook 自己却对多款外部 AI 爬虫关闭了大部分路径。单站日�
 
 ### 海目星隔空点亮微米级芯片
 
-海目星发布 Micro LED 晶圆无接触电致发光检测设备，用外部电场点亮芯片，赶在巨量转移前挑出坏点，省去探针逐一接触的麻烦。
+海目星发布 Micro LED 晶圆无接触电致发光检测设备，用外部电场点亮芯片，在巨量转移前筛出坏点，无需探针逐一接触。设备发布不等于批量交付。
 
-按厂商折算，一片 4 英寸晶圆全检约需 11 分钟。对 15×25 微米芯片，单个视场能测超过 3,500 颗。海目星援引客户测试称漏检率低于 0.1%。
+按厂商折算，4 英寸晶圆全检约需 11 分钟。对 15×25 微米芯片，单个视场能测超 3,500 颗。据厂商转述的客户测试，漏检率低于 0.1%，未见独立复测。
 
 ![Hymson 海目星无接触检测设备产品图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261226-daily-hymson-microled-ncel.png)
 
 *图片来源：快科技，2026-12-25。*
 
-### 酷派预告新机，屏幕尺寸只说了「7.* 英寸」
+### 酷派预告第二代阔直板手机
 
-酷派旗下方块数码预热第二代阔直板手机，海报只写了「7.* 英寸」。具体对角线长度、屏幕比例和真机外观都还没公布。
+据快科技刊载的酷派账号截图，酷派旗下方块数码预热海报只写了「7.* 英寸」，未公布具体对角线长度、屏幕比例和真机外观。
 
-### 双 PCIe 5.0 插槽上了七彩虹千元主板
+### 七彩虹千元主板配双 PCIe 5.0 M.2 插槽
 
 据 IT 之家和快科技，七彩虹战斧 B850M 超级黑刃 V15 开售，两个 M.2 插槽均升级到 PCIe 5.0 ×4，DrMOS 从 55A 升到 60A，还加了显卡快拆。
 
-快科技报道的京东自营首单价为 998.52 元。双盘能否同时跑满，还取决于所搭配的处理器和通道分配。
+据快科技，京东自营首单价为 998.52 元。双盘能否同时跑满还取决于处理器和通道分配，未获 V15 独立官方规格页或双盘满速实测。
 
 ![七彩虹战斧 B850M 主板商品宣传图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261226-daily-colorful-b850m-v15.png)
 
@@ -130,10 +130,8 @@ Facebook 自己却对多款外部 AI 爬虫关闭了大部分路径。单站日�
 ## 📦 GitHub Trending
 
 - [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 居全站日榜第一，新增 2,386 星，累计 77,430 星。手机本机能跑 DeepSeek Harness，也能切到 Claude Code、Codex，或用 SSH 连回电脑。
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) 居全站日榜第 13，新增 127 星，累计 7,335 星。它把角色动作和地图拼成浏览器可玩的 2D 游戏原型，v1.0.1 修了部分图片残留粉底的问题。
-- [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) 居 TypeScript 日榜第 12，新增 473 星，累计 8,577 星。Anthropic 这款研究预览工具用系统沙箱和网络代理限制本地 Agent 或 MCP 服务的读写和联网权限，无需容器。
-
-从手机上派发编程任务，到云端同时试几万条解法，每次尝试都得有个能放心跑代码的地方。
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) 全站日榜第 13、Python 日榜第 5，两个榜单均报日增 127 星，只计一次，累计 7,335 星。它把角色动作和地图拼成浏览器可玩的 2D 游戏原型，v1.0.1 修复部分图片粉底残留问题。
+- [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) 居 TypeScript 日榜第 12，新增 473 星；TypeScript 周榜第 4、本周 +993，日周不合计。累计 8,577 星。Anthropic 这款研究预览工具用系统沙箱和网络代理限制本地 Agent 或 MCP 服务的读写和联网权限，无需容器。
 
 ## 来源
 
@@ -160,8 +158,10 @@ Facebook 自己却对多款外部 AI 爬虫关闭了大部分路径。单站日�
 - [huashu-design v4.1](https://github.com/alchaincyf/huashu-design/releases/tag/v4.1.0)
 - [huashu-design v4.0](https://github.com/alchaincyf/huashu-design/releases/tag/v4.0.0)
 - [darwin-skill v3.1](https://github.com/alchaincyf/darwin-skill/releases/tag/v3.1.0)
-- [GitHub 全站日榜](https://github.com/trending)
+- [GitHub 全站日榜](https://github.com/trending)（各榜均为北京时间 12-26 03:51 左右快照）
+- [Python 日榜](https://github.com/trending/python?since=daily)
 - [TypeScript 日榜](https://github.com/trending/typescript?since=daily)
+- [TypeScript 周榜](https://github.com/trending/typescript?since=weekly)
 - [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
 - [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 - [sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
