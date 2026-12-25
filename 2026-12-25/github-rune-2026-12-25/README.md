@@ -19,8 +19,8 @@ Rust 界面框架 Rune 给了开发者一个省事的办法。哪怕运行程序
 ## 要点速览
 
 - 北京时间 12 月 25 日 07:02，Rune 有 14,458 星、659 次 fork。全站周榜第 12、Rust 周榜第 3，周增 3,396 星只算一次。
-- 两张日榜都没上，今日增星未知。Rune 不内置模型或 Agent，外部工具可用截图、元素树和输入回放检查界面。
-- 默认分支 dev 仍在预发布阶段，暂无 GitHub Release。fe9b5cf 是功能提交。编辑部未安装、编译或做跨框架性能测试。
+- 两张日榜都没上，今日增星未知。Rune 不内置模型或 Agent，外部工具可用截图、元素树和输入回放检查界面。README 的 OpenCode 画面是静态 Fixture，不是编辑部实测对话，也不能据此判断模型支持或费用。
+- 默认分支是 dev，README 标注项目仍处于预发布阶段，暂无 GitHub Release。fe9b5cf 是功能提交，不是发版。编辑部未安装、编译或做跨框架性能测试。
 
 ## 开关打开了，动画走到哪一帧？
 
@@ -42,7 +42,7 @@ cargo run -p hello -- --snap target/hello.png --scene on
 
 *图片来源：anomalyco/rune 仓库 README，2026-10-23。*
 
-上图是 Rune README 里的 OpenCode 静态演示，用预设内容展示会话界面。图里的模型名和费用只属于这份样例，无法据此判断 Rune 接了哪家模型。
+README 的 OpenCode 画面是静态 Fixture，不是编辑部实测对话，也不能据此判断模型支持或费用。
 
 ## 一张图找不到的毛病
 
@@ -92,7 +92,7 @@ target/debug/settings --script examples/settings/scripts/demo.json --frames 24 -
 
 全站周榜第 12 和 Rust 周榜第 3 显示同一笔周增 3,396 星。两个日榜都没列出 Rune，当日新增数未知。
 
-12 月 24 日的 fe9b5cf 给居中排版的 Markdown 正文增加了控制换行宽度的选项。默认分支仍是 dev，README 标明预发布，仓库尚无 GitHub Release。
+12 月 24 日的 fe9b5cf 是功能提交，不是发版。这次提交给居中排版的 Markdown 正文增加了控制换行宽度的选项。默认分支仍是 dev，README 标明预发布，仓库尚无 GitHub Release。
 
 准备新建项目，可以按 README 把完整提交 SHA 写进 Cargo.toml 的 rev。
 

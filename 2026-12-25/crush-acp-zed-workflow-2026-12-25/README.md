@@ -116,7 +116,7 @@ Zed 文档图里的 node 是通用示例。要启动 Crush，把下面的 JSON �
 
 ![Crush 终端使用 cyberpunk 配色](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261225-crush-crush-cyberpunk-official.png)
 
-*图片来源：Charmbracelet，2026-12-25。*
+*图片来源：Charmbracelet，2026-12-24。*
 
 这张图展示的是 1.2.1 新加的终端主题。换好主题不代表 ACP 已经连上，图里的余额和耗时也与练习无关。
 
