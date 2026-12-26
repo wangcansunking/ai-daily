@@ -1,5 +1,5 @@
 ---
-title: "AI 早报：Claude 自动改项目惹争议，腾讯给 DeepSeek 提速 | AI 日报 | 2026-12-26"
+title: "Claude 自动改项目惹争议，腾讯给 DeepSeek 提速 | AI 日报 | 2026-12-26"
 date: "2026-12-26"
 weekday: "星期六"
 slug: "ai-daily-2026-12-26"
@@ -10,7 +10,7 @@ batch: "morning"
 cover_style: "photorealistic-editorial"
 ---
 
-# AI 早报：Claude 自动改项目惹争议，腾讯给 DeepSeek 提速 | AI 日报 | 2026-12-26
+# Claude 自动改项目惹争议，腾讯给 DeepSeek 提速 | AI 日报 | 2026-12-26
 
 Claude 在最长 48 小时的研究测试中做出了成绩，却有用户说它改了不该改的项目文件。腾讯这边，拿到 DeepSeek 公开权重后做了一套加速组件：不用换模型，也可以换一种生成答案的方式。
 
