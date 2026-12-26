@@ -4,7 +4,7 @@ date: "2026-12-27"
 weekday: "星期日"
 slug: "tesla-grok-voice-fsd-supervised-2026-12-27"
 category: "big-tech-models"
-description: "美加部分早期测试车可以用语音启动监督版 FSD，驾驶员仍须随时接管。"
+description: "美加部分早期测试车可以用语音启动监督版 FSD，驾驶员仍须全程监督、随时准备接管。"
 cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261227-grok.png"
 batch: "morning"
 cover_style: "photorealistic-editorial"
@@ -26,7 +26,7 @@ cover_style: "photorealistic-editorial"
 
 “去杂货店”听上去很简单。坐在驾驶座上说这句话，你可能只想知道最近一家店有多远，也可能想把它加在回家路上，或者现在就要出发。
 
-这三种意图，前两种改的是地图上的信息。最后一种牵涉到一辆停着的车什么时候开始移动。Grok 这次更新最值得关注的地方，就在这点差别上。
+问店有多远，只是查信息。要让车带你去店里，一句话里就可能有两个请求。一个是设置导航，另一个是启动辅助驾驶。后一个请求是 Grok 这次才支持的。
 
 Grok 是 xAI 开发的 AI 助手，特斯拉把它接进了自家车机。FSD 是特斯拉的辅助驾驶系统，英文名后面还跟着一个常常被省掉的词，Supervised，意思是需要人监督。
 
@@ -55,13 +55,13 @@ Tessie 和 Teslascope 收录的同一份随车说明，把这项功能列为“S
 
 2026 年 12 月，语音能触及的范围又往前走了一步。驾驶员现在可以直接要求开启监督版 FSD，行程中还可以调整速度档。选档有预设范围，不能随口报个数字就让车照着开。
 
-从说出店名到车开进车位，镜头里只看得到一次对话，车上却有几套功能在接力。
+据 Olsen 自述，这趟行程从一句话开始。本文未做实车测试；按随车说明，这句话会调用车上不同的功能。
 
 Grok 接收请求，导航规划路线，启用后的 FSD 执行转向、加减速等辅助驾驶任务。即使助手把店名听得一字不差，也不能由此推断车辆更会应对突然横穿马路的行人。
 
 ![车主 @SeaC 拍摄的街景与车机视图，非官方演示](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261227-grok-03-drive-tesla-reality-view.jpg)
 
-*图片来源：Drive Tesla／@SeaC，2026-12-27。*
+*图片来源：Drive Tesla，2026-12-26。*
 
 上图来自车主 @SeaC，经 Drive Tesla 刊载。屏幕上的路面和蓝色路线是车机生成的行驶视图，单凭画面无法判断驾驶员刚才用了语音还是触屏。
 
@@ -73,7 +73,7 @@ Grok 接收请求，导航规划路线，启用后的 FSD 执行转向、加减�
 
 ![特斯拉 Tap to Park 触屏选位演示，非语音启动画面](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261227-grok-01-tesla-official-tap-to-go.jpg)
 
-*图片来源：特斯拉官方 X，2026-12-25。*
+*图片来源：特斯拉官方 X，2026-12-24。*
 
 远处的目的地有名字，直接报出来就行。眼前一排长得差不多的车位，手指在画面上点一下更容易指准。两种操作各有合适的时机，前提都是驾驶员能安全地操作。
 
@@ -101,7 +101,7 @@ Grok 接收请求，导航规划路线，启用后的 FSD 执行转向、加减�
 
 有相应使用权限的车主，可以在停车时先读本车更新说明，找一找语音启动条目。国内车主目前无法据这次推送用上新功能，目前也未见在中国开放的时间表。
 
-从前说完店名还得自己启动辅助驾驶，现在这一步可以交给 Grok，接下来一路上盯着路况的仍是驾驶员。
+已收到对应分支且有权限的车主，说完店名后可以接着请 Grok 启动辅助驾驶。驾驶员仍须全程留意路况，随时准备接管。
 
 ## 来源
 
