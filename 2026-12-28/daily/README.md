@@ -4,7 +4,7 @@ date: "2026-12-28"
 weekday: "星期一"
 slug: "ai-daily-2026-12-28"
 category: "ai-daily"
-description: "Google 开始部署密码学防护，Grok 4.8 候选版自报 56.8 分，优必选工业人形机器人累计下线超 5000 台。"
+description: "Google 开始部署密码学防护，马斯克自报 Grok 4.8 候选版跑出 56.8 分，优必选工业人形机器人累计下线超 5000 台。"
 cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261228-daily.png"
 batch: "morning"
 cover_style: "conceptual-3d"
@@ -12,12 +12,12 @@ cover_style: "conceptual-3d"
 
 # Google 给 Gemini 加密码学护栏，马斯克晒 Grok 4.8 跑分 | AI 日报 | 2026-12-28
 
-Google 开始限制 Gemini 协助削弱加密保护。马斯克则在 X 上晒出成绩单，Grok 4.8 候选版比上一代高了 22.4 分。
+Google 开始给两款 Gemini 部署密码学护栏。按马斯克自己贴出的图，Grok 4.8 候选版比 4.7 高 22.4 分。
 
 ## 要点速览
 
 - Gemini 仍可协助防御和教学，Google 计划把新限制写进使用政策，实际效果尚无独立评估。
-- Grok 4.8 的 56.8 分来自马斯克所贴图表，尚无独立成绩。
+- Grok 4.8 候选版的 56.8 分仅为马斯克自报，尚无独立测试成绩。
 - 昨晚用过 Claude 云会话的用户，先检查文件再整理旧对话。
 - 优必选累计下线超 5000 台工业人形机器人，包含多个机型，尚未见到实际到岗数。
 
@@ -27,20 +27,20 @@ Google 开始限制 Gemini 协助削弱加密保护。马斯克则在 X 上晒�
 
 Google DeepMind 12 月 27 日宣布，开始给 Gemini Carbon 和 Neon 部署专门的防护措施，限制模型协助削弱现有加密保护。
 
-按 Google 的说明，讲解密码学基础、帮助团队保护系统、为迁移到抗量子加密标准做准备，都可以继续。
+Google 称，模型仍可讲解密码学基础、协助保护系统和筹备向抗量子加密标准迁移。
 
 Google 还计划把限制写进使用政策。目前没有独立评估能说明这些措施能拦住多少高风险请求，又会误拦多少正常提问。
 
 ### 马斯克晒出 Grok 4.8 候选版成绩
 
-据 Tesla North 报道，马斯克贴出了两代模型的综合分。
+下表仅为马斯克自报的综合分，Tesla North 转述了该图，并未独立实测。
 
-| 模型 | 图中综合分 |
+| 模型 | 马斯克自报综合分 |
 |---|---|
 | Grok 4.7 | 34.4 |
 | Grok 4.8 候选版（1.8T） | 56.8 |
 
-马斯克另发帖称，候选模型在芯片设计任务上达到或超过公开前沿模型的水平。综合分并不能佐证这项专项表现，外界也还没见到独立测试成绩或可公开调用的新版接口。
+马斯克另发帖称，候选版的芯片设计能力达到或超过公开前沿模型。芯片设计表现同样只来自马斯克自述，与综合分不能互证。尚未见独立测试成绩或公开可用的新版接口。
 
 ![马斯克出席 SpaceX 财报直播的资料画面，非跑分图](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261228-daily-teslanorth-musk-spacex.jpg)
 
@@ -54,7 +54,7 @@ Google 还计划把限制写进使用政策。目前没有独立评估能说明�
 
 ![Financial Times 的 AI 债务报道配图，航拍大型设施](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261228-daily-financial-times.jpg)
 
-*图片来源：金融时报，2026-12-28。*
+*图片来源：金融时报，2026-12-27。*
 
 ### Claude 云会话恢复，旧对话先别删
 
@@ -68,11 +68,11 @@ Anthropic 称，部分网页版 Claude Code 和 Claude Cowork 会话一度无响
 
 ### DeepSeek 能搜到上回调用工具的记录了
 
-只记得上周排错时出现过一行报错，却想不起对话标题？
+记得报错内容，忘了对话标题？
 
 DeepSeek Harness 的 v0.4.0-rc.1 候选版把侧栏搜索扩到了正文、思考内容和工具调用记录。
 
-模型的搜索工具也能使用同一份索引。新版还允许在一个工作区配置多个本地目录，目前仍是预发布版本。
+模型的搜索工具也能用这份索引。候选版还支持在同一工作区配置多个本地目录。
 
 ![DeepSeek Harness 桌面客户端界面](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261228-daily-deepseek-harness-release.png)
 
@@ -82,7 +82,7 @@ DeepSeek Harness 的 v0.4.0-rc.1 候选版把侧栏搜索扩到了正文、思�
 
 新华社 26 日从国家数据局了解到，截至 11 月底，我国日均词元调用量已超过 1200 万亿，6 月为 500 万亿。
 
-词元是模型处理信息时切分出来的小单位。发一句提问和让模型通读一部长篇小说，都可能只点一次发送，消耗的词元却相差很远。
+词元是模型处理信息的基本单位。同样点一次发送，问一句话和让模型通读长篇小说，消耗的词元相差很大。
 
 统计细则尚未公开，不能据此推算有多少人在用 AI。
 
@@ -126,18 +126,18 @@ DeepSeek Harness 的 v0.4.0-rc.1 候选版把侧栏搜索扩到了正文、思�
 
 ## 🧩 热门 Skill
 
-Garry Tan 的 gstack 整仓累计获 146,052 星。以下两项更新已合入主分支，尚未正式发版，功能据提交说明，未安装实测。
+Garry Tan 的 `garrytan/gstack` 整仓累计 146,052 星。以下是两个既有 Skill 的主分支更新，均已合入、尚未正式发版；最新正式版仍是 `v1.115.0.0`。功能据提交说明，未安装实测。
 
 - [/land-and-deploy](https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/land-and-deploy) 在生产部署约十分钟后再走一遍用户操作流程，无法复查就不报「健康」。回滚或已有 /canary 监控等情况有例外。
 - [/build-check](https://github.com/garrytan/gstack/tree/61a22f75b3cd08a6397c23e428f82d90549636ca/build-check) 筛出超过 300 个测试文件时，改跑持续集成系统会对这次合并请求执行、且本地能跑的任务。跑不了的逐一列出，状态保留为「未就绪」。
 
 ## 📦 GitHub Trending
 
-以下为北京时间 28 日凌晨的榜单快照，功能据仓库说明，未安装实测。
+北京时间 28 日 03:55 的榜单快照；功能据 README，未安装实测。同一读数跨榜不相加，未取到不等于零。
 
-- [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) 排全站日榜第 4，当日新增 679 星，累计 7,893 星。让 Claude Code 或 Codex 起草领英帖子和评论，发出前交给本人审稿，不代发。
-- [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) 排 TypeScript 周榜第 20，本周新增 143 星，累计 12,151 星。在本地把 Hermes Agent、Claude Code 和 Codex 拉进群聊，还能画流程图让它们接力干活。
-- [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) 排 TypeScript 周榜第 7，本周新增 276 星，累计 6,101 星。Vercel Labs 没有发明新编程语言，这个实验让人用文字描述程序功能，由 AI 直接写机器码，再用工具检查字节。
+- [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) 全站日榜、Python 日榜均第 4，今日 +679 星（同一读数），本周新增未取到，累计 7,893 星。让 Claude Code 或 Codex 起草领英帖子、评论和回复，先交本人审稿，不代发。
+- [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) TypeScript 周榜第 20，本周 +143 星，今日新增未取到，累计 12,151 星。在本地把 Hermes Agent、Claude Code 和 Codex 拉进群聊，还能画流程图让它们接力干活。
+- [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) TypeScript 周榜第 7，本周 +276 星，今日新增未取到，累计 6,101 星。Vercel Labs 没有发明新编程语言，这个实验让人用文字描述程序功能，由 AI 直接写机器码，再用工具检查字节。
 
 昨天用 Claude 改过文件的话，今天继续工作前，先打开最后保存的版本。
 

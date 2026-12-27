@@ -16,9 +16,10 @@ cover_style: "minimal-still-life"
 
 ## 要点速览
 
-- 12 月 27 日，OpenAI 声称得到了数域上阿贝尔簇的完整 BSD 公式，包含有理数上椭圆曲线的情形。预印本尚未经同行评审确认。
+- 12 月 27 日，OpenAI 声称得到了数域上阿贝尔簇的完整 BSD 公式，包含有理数上椭圆曲线的情形。
 - 一周前的稿件讨论分数解有几个独立方向，这次还要算出一个精确的系数。
-- 外部复核中，18,108 个模块已全部编译通过。其他检查仍在进行，数学界尚未确认这套证明。
+- 滑铁卢大学的 Michael Rubinstein 仍在独立复核。18,108 个模块已编译通过，但后续检查尚未完成，编译通过不等于数学界确认了证明。
+- 这 8 篇预印本尚未通过同行评审，不能视为猜想已解决。克雷数学研究所也没有发布授奖公告。
 
 ## 一条曲线，能藏下多少组分数解？
 
@@ -77,7 +78,7 @@ cover_style: "minimal-still-life"
 
 ![BSD 强版定理的 Lean 陈述，12 月 28 日 04:52 留存](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261228-bsd-lean-strong-bsd.png)
 
-*图片来源：OpenAI 数学仓库，2026-12-27。*
+*图片来源：OpenAI 数学仓库。*
 
 读这份代码，可以先找定理的条件。假设一道题要求对所有曲线成立，翻译时不小心多加了一个前提，只剩某一类曲线满足条件，机器完全可能给这道缩小了范围的题打勾。
 
@@ -87,13 +88,15 @@ cover_style: "minimal-still-life"
 
 北京时间 28 日 5 时 52 分，进度页显示，所需的 18,108 个模块已全部编译通过，内核已重新检查其中 18,083 个。
 
+编译通过说明这些模块在指定的 Lean 环境里成功构建，不能单凭这个数字断定代码忠实表达了数学原题，也不表示全部独立核验已经通过。
+
 另一个工具 Comparator 负责比对证明和预先指定的命题，11 项中已有 2 项通过。页面上醒目的 80.2% 指工作进度，不能读成证明有八成把握正确。
 
 ![Rubinstein 独立检查仪表盘，画面更新至北京时间 12 月 28 日 04:51](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261228-bsd-rubinstein-progress.png)
 
-*图片来源：Michael Rubinstein，2026-12-28。*
+*图片来源：Michael Rubinstein。*
 
-克雷数学研究所 12 月 23 日已就前一批材料发声，指出从宣布结果走到人类严谨理解仍有艰苦的路要走。当时新稿尚未合入。这八篇预印本仍未经同行评审确认。
+克雷数学研究所 12 月 23 日已就前一批材料发声，指出从宣布结果走到人类严谨理解仍有艰苦的路要走。当时新稿尚未合入。Rubinstein 的独立复核还在进行。这 8 篇新稿尚未通过同行评审，不能据此说猜想已解决；克雷数学研究所也没有发布授奖公告。
 
 ## 从奥数赛场到开放难题，读者也能翻开底稿
 
@@ -109,7 +112,7 @@ OpenAI 没有逐步披露模型与研究者的分工，不能把整套成果归�
 
 页面写着 Rank 1，再往下找生成元，就能看到支撑这条无穷点列的起点。一个例子当然证明不了普遍结论。
 
-这八篇预印本能否站住脚，最终还得有人讲清楚，机器走完的每一步为什么恰好回答了伯奇和斯温纳顿-戴尔当年提出的问题。
+这八篇预印本能否站住脚，最终还得有人讲清楚，机器正在检查的论证为什么恰好回答了伯奇和斯温纳顿-戴尔当年提出的问题。
 
 ## 来源
 
@@ -122,6 +125,7 @@ OpenAI 没有逐步披露模型与研究者的分工，不能把整套成果归�
 - [强版定理代码](https://github.com/openai/math/blob/5fb5af031f96140e0879663415a68e2969072960/lean/ComparatorChallenges/StrongBSD.lean#L153-L174)
 - [克雷研究所题面](https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/)
 - [克雷研究所声明](https://www.claymath.org/news/millennium-prize-problems-update-2/)
+- [Clay 奖项规则](https://www.claymath.org/millennium-problems/rules/)
 - [滑铁卢大学说明](https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/)
 - [复核进度](https://mrubinst.github.io/openai-bsd-lean-check/)
 - [Lean证明检查](https://lean-lang.org/doc/reference/latest/ValidatingProofs/)
