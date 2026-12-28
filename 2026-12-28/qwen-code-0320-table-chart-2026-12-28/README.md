@@ -23,7 +23,7 @@ cover_style: "data-visualization"
 
 ![同名的两条 North 在柱状图上各占一根柱子](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261228-qwen-1.png)
 
-*图片来源：Qwen Code PR #22167，2026-12-24。*
+*图片来源：Qwen Code PR #22167，2026-12-23。*
 
 ## 比较几个数，何必先开一场对话
 
@@ -60,7 +60,7 @@ East,201,10,July
 
 终端进入这个文件夹，运行 qwen serve --open。
 
-浏览器默认打开 本机 4170 端口的页面（127.0.0.1:4170）。
+浏览器默认打开本机 4170 端口的页面（127.0.0.1:4170）。
 
 如果提示认证，按引导设置服务商，也可以启动 qwen 后输入 /auth。
 
@@ -92,7 +92,7 @@ East,201,10,July
 
 ![点击 54 后定位第 4 条记录，草稿只带入两格](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261228-qwen-4.png)
 
-*图片来源：Qwen Code PR #22172，2026-12-24。*
+*图片来源：Qwen Code PR #22172，2026-12-23。*
 
 点 Add point to draft，草稿会引用 A4 和 B4，分别对应 North 和 54。
 
