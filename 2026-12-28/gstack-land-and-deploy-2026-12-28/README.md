@@ -100,7 +100,7 @@ Garry Tan 在 gstack 里给 AI 编程助手写了一套发布操作说明。翻�
 
 ![gstack 官方开发流程从需求到提交合并请求](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261228-gstack-5.png)
 
-*图片来源：gstack 仓库 README，2026-12-25。*
+*图片来源：gstack 仓库 README。*
 
 上图是官方画的开发流程，走到提交合并请求为止。上线后想多观察一阵可用 /canary。两次抽查不会在后台一直守着，半小时后才冒头的毛病照样可能漏掉。
 
