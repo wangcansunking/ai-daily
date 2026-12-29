@@ -14,11 +14,11 @@ cover_style: "magazine-collage"
 
 让 Claude 帮忙改一份文档，它还需要知道你的硬盘型号、电脑有没有开 VPN、是不是由公司管理吗？
 
-12 月 29 日，Anthropic 在事后说明里确认，桌面版的一次反欺诈试验收集了这类信息，试验已经关停。
+12 月 29 日，Anthropic 在事后说明里确认，桌面版的一次反欺诈试验收集了这类信息。研究者披露这项检查后，Anthropic 在服务器端叫停了试验。用户更新桌面版后，电脑上的检查代码才会被移除。
 
 ## 要点速览
 
-- 藏在 Claude 桌面版里的设备检查组件叫 Umber Finch。研究者把它翻出来后，一名员工的回应在 X 上获得约 662 万次浏览。
+- 藏在 Claude 桌面版里的设备检查组件叫 Umber Finch。据 12 月 29 日下午的快照，Hacker News 上的讨论主帖获得近 3,000 分，Anthropic 员工的回应在 X 上获得约 662 万次浏览。
 - Anthropic 承认，写进应用的代码超出了试验所需的范围。公司称这次检查没有读取聊天、文档或键入内容。
 - 服务器端已停测。要把残留代码从电脑上移走，还需要更新客户端。
 
@@ -32,7 +32,7 @@ cover_style: "magazine-collage"
 
 ![LiteLoaderCC 在 GitHub 展示的 Windows 设备检查研究](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261229-liteloadercc-1.png)
 
-*图片来源：LiteLoaderCC，2026-12-26。*
+*图片来源：LiteLoaderCC。*
 
 最让人吃惊的数字出自一次离线实验。研究者在本地运行从 Windows 版 20.3155.1 找到的组件，观察到 153 次系统查询，生成的报告有 136 个字段。
 
@@ -46,9 +46,9 @@ cover_style: "magazine-collage"
 
 12 月 28 日凌晨，Anthropic 员工 Addy Osmani 回复说，公司要抓批量养号和倒卖 Claude 使用权的人，试验没读聊天，已经关闭。
 
-截至次日下午记者记录时，野生变量的帖子约有 456 万次浏览，Osmani 的回应约有 662 万次。
+据记者 12 月 29 日下午记录的 X 浏览量快照，野生变量的帖子约有 456 万次浏览，Osmani 的回应约有 662 万次。
 
-Hacker News 上转发回应的主帖拿到 2,983 分，留下 784 条评论。
+同一天下午的 Hacker News 快照显示，转发回应的主帖拿到 2,983 分，留下 784 条评论。
 
 ![Hacker News 转发员工回应的讨论界面](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261229-hacker-2.png)
 
@@ -72,7 +72,7 @@ Hacker News 上转发回应的主帖拿到 2,983 分，留下 784 条评论。
 
 ![Claude 帮助中心的反欺诈试验说明](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261229-claude-3.png)
 
-*图片来源：Claude 帮助中心，2026-12-29。*
+*图片来源：Claude 帮助中心。*
 
 Anthropic 在 29 日的说明里列出了七类信息。具体采集内容因设备而异。
 
@@ -97,7 +97,7 @@ OpenAI 和 Cursor 的隐私政策也都列出设备信息以及防欺诈用途�
 
 ![Mac 版 ChatGPT 与 Xcode 联动预览修改](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261229-chatgpt-4.png)
 
-*图片来源：OpenAI 帮助中心，2026-12-03。*
+*图片来源：OpenAI 帮助中心。*
 
 ## 用 Claude 的人，现在该做什么
 
