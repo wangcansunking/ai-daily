@@ -22,7 +22,7 @@ cover_style: "conceptual-3d"
 - Arena 单图编辑榜上，千问拿到 1481 分，与一款 GPT 图像模型同分。连续改稿是另一道题。
 - API 已开放，按北京地区报价，拿一张原图改出一张 1K 图片，图像费用合计 0.13 元。
 
-## 蒙娜丽莎换了衣服，手还放在原处吗？
+## 千问给蒙娜丽莎换装，双手会不会跟着变？
 
 ![蒙娜丽莎换装演示中的黄色衣裙](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261231-qwen-mona.jpg)
 
@@ -54,7 +54,7 @@ cover_style: "conceptual-3d"
 
 这是给同一张海报拟的示例指令。真要把它做成一组电商图，正面照里的标签最好清晰到放大后能读。模型没见过的小字，再像真的也可能是它猜出来的。
 
-## 玻璃瓶抠出来，难的是背景还得透得过去
+## 千问直出透明底，玻璃能透光却不会换倒影
 
 ![透明背景上的精华液滴管瓶](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261231-qwen-serum.webp)
 
@@ -68,7 +68,7 @@ cover_style: "conceptual-3d"
 
 透明度也有管不到的地方。把窗边的瓶子挪进夜景，玻璃上的亮窗倒影还在。想让倒影和环境一起变化，需要重新处理光影。拿到的透明图里也没有可单独编辑的瓶盖、标签和液体图层。
 
-## 一封信写了 158 轮，和一次写对整封信差在哪儿？
+## 千问写信改了 158 轮，和一次写对差在哪儿？
 
 ![多轮逐字写成的中文信件](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261231-qwen-letter.jpg)
 
@@ -88,7 +88,7 @@ cover_style: "conceptual-3d"
 
 两个榜的分数各有标尺。盲选时，观众可能更喜欢光线漂亮的版本，可卖家宁愿要光线普通、标签一字没错的那张。单图偏好分解释不了谁能把第 50 稿改得最准。
 
-## 改一张图 1 角 3 分，多放参考图怎么算？
+## 千问改图 1 角 3 分，参考图越多要多花多少？
 
 开发者可以在千问 AI 平台调用 qwen-image-3.5，上传原图和修改指令，选定输出尺寸。北京地区每张输入图收 0.05 元，1K、2K 输出每张分别收 0.08 元、0.16 元。
 
