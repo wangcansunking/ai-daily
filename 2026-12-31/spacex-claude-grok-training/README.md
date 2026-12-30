@@ -1,0 +1,104 @@
+---
+title: "SpaceX 被曝用 Claude 训练 Grok"
+date: "2026-12-31"
+weekday: "星期四"
+slug: "spacex-claude-grok-training"
+category: "big-tech-models"
+description: "从编程样例到整座机房，拆开 Claude 与 Grok 之间的服务、训练和算力交易。"
+cover: "https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/covers/20261231-grok.png"
+batch: "morning"
+cover_style: "magazine-photo-collage"
+---
+
+# SpaceX 被曝用 Claude 训练 Grok
+
+SpaceX 把一整座数据中心的算力租给了 Anthropic。现在《纽约时报》爆料，SpaceX 的工程师还盯上了对方另一件宝贝，Claude 一步步写出程序的过程。
+
+马斯克在北京时间 12 月 31 日凌晨回应，Grok 训练用了约 130 万亿个 token，Anthropic 那点编程样例无足轻重。
+
+## 要点速览
+
+- 据媒体报道，一个项目计划收集 100 万个编程样例，收集到 10 万个时叫停。相关指控尚未独立证实。
+- 马斯克说，最近暂停使用 Claude 的人是他自己，争议涉及工程数据的归属。
+- Anthropic 公开的商业条款同时写了两件事，客户拥有输出，训练竞争模型受到限制。
+
+## Grok 想学的，可能恰恰是程序员很少提交的部分
+
+一个程序员请 Claude 修好一段代码，最后提交的往往只有几行改动。至于 Claude 一开始猜错了哪里，翻过哪些文件，后来又怎么发现真正的问题，通常不会写进程序里。
+
+如果你正在做一个能独立干活的编程助手，这段过程就很有吸引力。只给它看改完的代码，它能看到答案。把找到答案的过程也留下，它还有机会学会卡住以后该往哪儿找。
+
+据 Engadget 转述，《纽约时报》采访了十多位 SpaceX 现任和前任员工。受访者描述了一项持续一年多的行动，目的是借助 Anthropic 的模型改善 Grok 的表现。
+
+其中一个项目据称想收集 100 万个分步完成编程任务的样例，到 10 万个时停了下来。这个数字描述的是收集进度，有多少最终进入训练，外界并不知道。
+
+业内把一个模型借另一个模型的输出学习的做法叫作蒸馏。学生可以从老师给出的解题示范中学习，不必拿到老师内部的模型参数。老师和学生也完全可以来自同一家公司。
+
+这次引发争论的是，扮演老师的 Claude 自己就在争夺程序员客户。假如一家公司的编程助手靠竞争对手的示范学会修错，两款助手将来可能争夺同一份企业订单。
+
+## 130 万亿个 token，能回答多少问题？
+
+马斯克这条回复已有约 66 万次浏览。他给出了 Grok 训练的总量，认为来自 Anthropic 的编程样例少到可以忽略。读到这里，很容易顺手拿 10 万去除以 130 万亿。
+
+两边的单位却不同。token 是模型处理文字和代码时切出来的片段，一段对话可能包含许多这样的片段。一个样例则可能只有短短几行，也可能是多轮修改和一长串工具返回的结果。
+
+即使知道每个样例有多长，还得知道它们用在了哪里。如果这批样例集中在修复罕见错误上，它们在全部文本里占比再小，在同类编程题中也可能占很大一部分。
+
+判断这批材料到底给 Grok 带来了多少帮助，最有说服力的证据会是两次条件相近的训练，只有一次加入这些材料，再比较两个模型解决陌生编程题的表现。双方都没有公开这种对照结果。
+
+## 谁停了 Claude？马斯克给出另一条时间线
+
+按《纽约时报》的说法，Anthropic 高层发现情况后向 SpaceX 交涉，一些参与项目的员工随后失去了 Claude 访问权限。
+
+马斯克对最近一次停用的描述恰好相反。他说，自己让 SpaceX 和特斯拉暂停使用 Anthropic 的服务，又在几天内恢复了访问。他还称特斯拉上周签了长期使用协议。
+
+他打了个比方，工程师用一款软件完成设计，软件公司怎么就能拥有工程师的知识产权？他担心的是，企业资料经过多款 AI 处理后，企业自己反倒没法再利用这些资料。
+
+想象一下，一家车企把自家的故障记录交给 AI 整理。记录来自车辆，整理后的报告来自模型，两者又可能一起出现在下一版维修手册里。实际工作中，确实很难把它们拆得干干净净。
+
+不过，争论还有另一半。哪怕车企能自由使用这本手册，也不能据此推出它买到了用服务训练竞争模型的许可。
+
+| 一家公司做的事 | 得到了什么 | 直接用途 |
+| --- | --- | --- |
+| 工程师用 Claude 修错 | 代码修改建议 | 交付自己的软件 |
+| 用模型回答教 Grok | 可供学习的示范 | 改变模型今后的表现 |
+| 把机房租给 Anthropic | 算力租赁收入 | 让对方运行模型 |
+
+Anthropic 的公开商业条款规定，客户保留输入的权利、拥有输出，同时限制客户使用服务开发竞争产品，包括训练竞争模型。OpenAI 的个人使用条款也限制用输出开发竞争模型。
+
+对开发者来说，一个常见的分岔口在项目结束以后。把客服助手拟好的答复发给顾客，是在完成这笔工单。几个月后，有人提议拿积累下来的对话训练一款对外出售的客服模型，用途已经变了。
+
+这时候值得保留的，除了客户最初的问题，还有哪几段由员工撰写、哪几段由外部模型生成，以及当时购买的服务允许怎样复用。等所有对话都混成一列纯文本，再回头分清来源就很难了。
+
+## Claude 用户其实早就用上了双方合作的成果
+
+![SpaceX 公布与 Anthropic 的算力合作](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261231-spacex-partner.png)
+
+*图片来源：SpaceX Super Intelligence，2026-05-06。*
+
+5 月 6 日，Anthropic 公布了与 SpaceX 的合作。按公告，Anthropic 签约使用田纳西州 Colossus 1 数据中心的全部算力，当月可新增超过 300 兆瓦容量，涉及超过 22 万块英伟达 GPU。
+
+![孟菲斯 Colossus 数据中心园区航拍](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261231-colossus-campus.jpg)
+
+*图片来源：Colossus 官网。*
+
+对当时经常写着写着就碰到额度上限的程序员，变化来得更直接。Anthropic 说，包括这笔交易在内的多项算力合作，让它得以提高 Claude Code 和 API 的使用上限。
+
+当日，Pro、Max、Team 和按席位付费的企业套餐，Claude Code 每五小时的使用限额翻倍。Opus 接口第一档每分钟可输入的 token 也从 3 万增至 50 万。
+
+![Claude Opus 各档每分钟输入和输出限额调整](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20261231-claude-chart.webp)
+
+*图片来源：Anthropic，2026-05-06。*
+
+多租一座机房，能帮 Claude 同时服务更多程序员。至于这些程序员所在的公司能拿 Claude 的回答做什么，得回到各自签下的约定。
+
+马斯克没有明确否认使用过样例，Anthropic 也未见单独公开回应。涉及的 Grok 版本、实际训练规模、授权情况和长期协议条款均未获独立证实，目前没有法院认定违约。
+
+这场争议留下的关键问题，是一段获准拿来交付工作的回答，能否再拿去教会一个竞争对手做同样的工作。
+
+## 来源
+
+- [《纽约时报》调查](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) · [Engadget 对采访及项目数字的转述](https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/)
+- [马斯克 12 月 31 日回应](https://x.com/elonmusk/status/2138338069463912780)
+- [Anthropic 算力合作与额度调整](https://www.anthropic.com/news/higher-limits-spacex) · [SpaceX 合作公告](https://spacexsi.com/news/anthropic-compute-partnership) · [Colossus 园区](https://spacexsi.com/colossus)
+- [Anthropic 商业条款](https://www.anthropic.com/legal/commercial-terms) · [OpenAI 使用条款](https://openai.com/policies/terms-of-use/)
