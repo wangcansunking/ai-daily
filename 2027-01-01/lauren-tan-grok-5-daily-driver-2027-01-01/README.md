@@ -12,14 +12,14 @@ cover_style: "magazine-photo-collage"
 
 # 不再只做并行：Poteto 换 Grok 5 当主力
 
-以前要把一大批任务同时派出去时，Lauren Tan 才会用上 Grok。1 月 1 日，她说自己正在把 Grok 5 换成日常主力。Tan 在网上叫 Poteto，据 AI Engineer 会务资料，她在 SpaceXSI 做 Grok Bot 工程，这次谈的是自家公司的模型。
+1 月 1 日，Lauren Tan 说她正在把 Grok 5 换成日常主力。她说，过去也会用 Grok 分派大批并行任务，却从没把它设成主力。Tan 在网上叫 Poteto，据 AI Engineer 会务资料，她在 SpaceXSI 做 Grok Bot 工程，这次谈的是自己所在机构的模型。
 
 ## 要点速览
 
-- Tan 自述，她以前几乎什么事都用 Claude，后来第一次换主力选的是 Neon；旧版 Grok 只在大批任务并行时用。
+- Tan 自述，她以前几乎什么事都用 Claude，后来第一次换主力选的是 Neon；旧版 Grok 她会用来跑大批并行任务，但从没当过主力。
 - 这次她说要同时换掉日常主力和并行任务用的模型，依据是自己项目里的私人评测。
 - 她另发了一组个人 3D 演示，自称 Grok 5 为各场景写了定制引擎；这不是独立跑分。
-- Grok 5 仍是封闭测试。手边已有两款助手的话，拿同一个小任务分别做一遍，就能体会什么叫适合当主力。
+- Grok 5 官网写明封测参与者和 Grok Ultra 用户可用，其他读者可申请，提交不等于获准；企业 API 的模型访问仍仅向获选团队开放。手边已有两款助手的话，拿同一个小任务分别做一遍，就能体会什么叫适合当主力。
 
 ![AI Engineer 讲者档案中的 Lauren Tan 照片及工作简介](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20270101-evening-tan-speaker.png)
 
@@ -29,7 +29,7 @@ cover_style: "magazine-photo-collage"
 
 北京时间 1 月 1 日 04:57，Tan 在 X 的长帖里回忆，以前她几乎事事都用 Claude。几个月前，她第一次把日常主力换成 Neon，也就是 Google 的 Gemini 4 Neon。
 
-她以前用 Grok 的时机很明确：手里有一大批活，想同时分派给多个智能体。到了 Grok 5，她写道：“Grok 5 is the first time ever that i'm actually switching my daily driver (and my swarms) to Grok.” 也就是这一次，她在换平时第一个打开的模型，并行任务也一起换。
+她说，以前用 Grok 多是在手里有一大批活、想同时分派给多个智能体的时候。到了 Grok 5，她写道：“Grok 5 is the first time ever that i'm actually switching my daily driver (and my swarms) to Grok.” 也就是这一次，她在换平时第一个打开的模型，并行任务也一起换。
 
 ![Lauren Tan 换主力长帖的开头，提到此前的 Claude 和 Neon](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20270101-evening-tan-post.png)
 
@@ -39,7 +39,7 @@ cover_style: "magazine-photo-collage"
 
 长帖发出后，到当天约中午的记者快照，已有约 59.3 万浏览、1.23 万赞。它有看头的地方在于：Tan 早就愿意让 Grok 干活，但以前仍会选别的模型做自己的默认搭档。这次她公开说，那个分工要变了。
 
-## 私人评测让她愿意换，3D 演示让人看到她在做什么
+## Poteto 为什么把主力换成 Grok 5：她看的是自己的代码
 
 同一条长帖里，Tan 紧接着写道：“i don't want to overhype it, but it is really quite good based on my own private evals on my projects”。她不想吹过头，判断来自她在自己项目上做的评测。她也点名夸了两件事：Grok 5 善于沟通，代码写得好。
 
@@ -51,11 +51,11 @@ cover_style: "magazine-photo-collage"
 
 举个直观的区别：你可以欣赏一个实时跑起来的 3D 场景，同时对「明天改一处会不会坏另一处」一无所知。看演示回答的是做出了什么；当主力还得面对第二轮、第三轮，甚至原作者不在时别人怎么接手。
 
-## 没拿到 Grok 5，也能试出谁适合当主力
+## Grok 5 当不当主力？先让手头两款助手做同一件事
 
-Grok 5 官网目前写着 **closed beta**，可以申请但不等于获准，官方企业 API 文档也只面向获选团队开放。能打开 Tan 的演示，是在运行她分享的作品；能在自己的项目里调用 Grok 5，则取决于你有没有拿到访问资格。
+官网写明封测参与者和 Grok Ultra 用户可用，其他读者可申请，提交不等于获准；企业 API 的模型访问仍仅向获选团队开放。能打开 Tan 的演示，是在运行她分享的作品；能在自己的项目里调用 Grok 5，则取决于你有没有拿到访问资格。
 
-![Grok 5 页面显示封闭测试和申请按钮](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20270101-evening-grok-beta.png)
+![Grok 5 申请页注明封测参与者和 Grok Ultra 用户可用，并显示申请按钮](https://raw.githubusercontent.com/wangcansunking/daily-report-images/master/20270101-evening-grok-beta.png)
 
 *图片来源：Grok 5 Beta 申请页。*
 
